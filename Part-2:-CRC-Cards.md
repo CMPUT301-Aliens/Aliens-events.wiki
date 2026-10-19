@@ -2,13 +2,16 @@
 
 
 Reservation Cards: 
+
  ReserveActivity:- 
+
   Responsibility :-
 * -Decline a lottery win 
 *    -Show available dates after winning
 *    -Choose a campsite and dates when winning a multi-campsite lottery
 *    -Confirm campsite rules before reservation
 *    -Make a reservation
+
   Collaborators: ReservationController, LotteryController, Reservation, Campsite, Lottery, ReservationDetailsActivity 
 	
 MyReservationsActivity:-

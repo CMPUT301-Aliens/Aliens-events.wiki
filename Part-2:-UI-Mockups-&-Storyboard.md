@@ -4,3 +4,5 @@
 
 
 ## Storyboards
+User storyboard:
+<img width="1000" height="1000" alt="Group 13 (1)" src="https://github.com/user-attachments/assets/14dd77b6-15f9-416c-ab45-e2f7fbd273d2" />

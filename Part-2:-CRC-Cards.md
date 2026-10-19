@@ -15,8 +15,9 @@ Reservation Cards:
   Collaborators: ReservationController, LotteryController, Reservation, Campsite, Lottery, ReservationDetailsActivity 
 	
 MyReservationsActivity:-
+
  Responsibility :-    
-*     -View active reservations 
+*View active reservations 
 *     -View past reservations
 *     -Cancel a reservation 
 *     -Download a cancellation as CSV

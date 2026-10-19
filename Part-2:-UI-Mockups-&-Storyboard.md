@@ -1,8 +1,15 @@
 ## Mockups
+user screens:
 <img width="500" height="500" alt="Group 1" src="https://github.com/user-attachments/assets/73ff65a0-cc08-4ceb-9038-76992b525120" />
 <img width="800" height="800" alt="Group 2" src="https://github.com/user-attachments/assets/480a16b8-c458-48c1-8de6-7d3f1afe778d" />
 
+campsite owner screens:
+<img width="800" height="800" alt="Group 3_ Campsite Owner Screens (7 Screens)" src="https://github.com/user-attachments/assets/747111b3-0396-4d20-8826-fd9307fadc9c" />
+
+admin screens:
+<img width="800" height="800" alt="Group 4_" src="https://github.com/user-attachments/assets/9d87e94d-b91b-41ca-9e2e-d59912d05799" />
 
 ## Storyboards
 User storyboard:
 <img width="1000" height="1000" alt="Group 13 (1)" src="https://github.com/user-attachments/assets/14dd77b6-15f9-416c-ab45-e2f7fbd273d2" />
+

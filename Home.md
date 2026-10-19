@@ -3,9 +3,11 @@ Welcome to the Aliens-events wiki!
 ## Team Members :
 - Harnoor Tihar
 - Edward Bui
-- Esther
-- Owen
+- Esther Sim
+- Owen Luo
+- Owen Ayotte
 - Janapriya
+- Mudit Mathur
 
 
 ## Part 2 

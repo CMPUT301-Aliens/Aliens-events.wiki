@@ -1,9 +1,9 @@
-### CRC Cards
+# CRC Cards
 
 
 ## Reservation Cards: 
 
-#  ReserveActivity:- 
+###  ReserveActivity:- 
 
   Responsibility :-
 * Decline a lottery win 
@@ -14,7 +14,7 @@
 
   Collaborators: ReservationController, LotteryController, Reservation, Campsite, Lottery, ReservationDetailsActivity 
 	
-# MyReservationsActivity:-
+### MyReservationsActivity:-
 
  Responsibility :- 
    
@@ -22,16 +22,17 @@
 * View past reservations
 * Cancel a reservation 
 * Download a cancellation as CSV
+
    Collaborators: ReservationController, Reservation, ReservationDetailsActivity, MessageActivity 
 
-# ReservationDetailsActivity:
+### ReservationDetailsActivity:
 
  Responsibility :-
 
 * Download a reservation as CSV 
    Collaborators: ReservationController, Reservation 
 
-# OwnerReservationActivity
+### OwnerReservationActivity
 
  Responsibility :-
 * View booked dates 
@@ -39,12 +40,13 @@
 * Reject a reservation
 * View active reservation for my campsites
 * View past reservations for campsites
+
    Collaborators: ReservationController, Reservation, Campsite, MessageActivity 
 
 
 
 
-# ReservationController:-
+### ReservationController:-
 
  Responsibility :-
 
@@ -54,9 +56,10 @@
 * Send a reservation confirmation
 * Send a cancellation confirmation
 * Create a CSV file for reservation or cancellation 
+
    Collaborators: ReservationDB, Reservation, Campsite, NotificationController, ReserveActivity, MyReservationsActivity, ReservationDetailsActivity, OwnerReservationsActivity 
 
-# ReservationDB:-
+### ReservationDB:-
 
  Responsibility :-
 
@@ -64,6 +67,7 @@
 * Updates a reservation status and refund status
 * Reads an entrants reservation or the reservations for an owners campsites
 * Reads a campsites booked dates
+
    Collaborators: DBConnector, Reservation, ReservationController 
 
 Reservation
@@ -72,7 +76,7 @@ Responsibility :-
 
 ## User Cards: 
 
-# ProfileActivity:-
+### ProfileActivity:-
 
  Responsibility :-
 
@@ -80,29 +84,33 @@ Responsibility :-
 * Delete profile
 * Opt out of notifications
 * Update profile
+
  Collaborators: UserController, User 
 
-# PolicyActivity:-
+### PolicyActivity:-
 
  Responsibility :-
 * View the app policy and guidelines
+
  Collaborators: WelcomeActivity 
 
-# WelcomeActivity:-
+### WelcomeActivity:-
 
  Responsibility :- 
 
 * Switch to owner or entrant
+
  Collaborators: UserController, User, BrowseCampsitesActivity, MyCampsitesActivity, AdminDashboardActivity, ProfileActivity, NotificationActivity, PolicyActivity 
 
-# UserController:-
+### UserController:-
 
  Responsibility :-
 
 * Identify user by their device
+
  Collaborators: UserDB, User, WelcomeActivity, ProfileActivity, AdminDashboardActivity, AdminImagesActivity 
 
-# UserDB:-
+### UserDB:-
 
  Responsibility :-
 
@@ -110,58 +118,65 @@ Responsibility :-
 * Updates and deltes users 
 * Stores and deltes profiles images in firebase storage 
 * Reads all users (for the admin)
+
  Collaborators: DBConnector, User, UserController 
-User
+
 
 ## Notification and message Cards:
 
-# NotificationActivity:-
+### NotificationActivity:-
 
  Responsibility :-
 
 * View my notifications received (entrant )
+
 Collaborators: NotificationController, Notification, ReserveActivity 
 
-MessageActivity:-
+### MessageActivity:-
 
  Responsibility :-
 
 * Message an entrant who is reserving
+
  Collaborators: MessageController, Message 
 
-# NotificationController
+### NotificationController
 
  Responsibility :-
 
 * Log every notification for admin logs
 * Skip notifications for user who opted out 
 * Sends notification to its recipients
-* Sends owner’s notification to everyone on the waiting list 
+* Sends owner’s notification to everyone on the waiting list
+ 
  Collaborators: NotificationDB, Notification, User, LotteryController, ReservationController, NotificationActivity, WaitingListActivity, AdminLogsActivity 
 
-# MessageController:-
+### MessageController:-
 
  Responsibility :-
 
 * Log every message for admin logs
 * Sends a message between owner and entrant
- Collaborators: MessageDB, Message, MessageActivity, AdminLogsActivity 
+ 
+Collaborators: MessageDB, Message, MessageActivity, AdminLogsActivity 
 	
-# NotificationDB:-
+### NotificationDB:-
 
  Responsibility :-
 
 * Saves notifications to firestore
 * Reads notifications by recipient ,by sender , or all of them
- Collaborators: DBConnector, Notification, NotificationController  
+ 
+Collaborators: DBConnector, Notification, NotificationController  
 
-# MessageDB:-
+### MessageDB:-
 
  Responsibility :-
 
 * Saves messages to firestore
 * Reads messages from one conversation , or all messages
- Collaborators: DBConnector, Message, MessageController 
+ 
+Collaborators: DBConnector, Message, MessageController 
 
 Notification
  Responsibility :-
@@ -171,31 +186,36 @@ Responsibility :-
 
 Admin Cards: 
 
-AdminDashboardActivity:-
+### AdminDashboardActivity:-
  Responsibility :-
-*     -Browse campsites 
-*     -Remove a campsite
-*     -Browse profiles
-*     -Remove a profile 
-*     -Remove an owner who violates policy
- Collaborators: CampsiteController, UserController, Campsite, User 
+* Browse campsites 
+* Remove a campsite
+* Browse profiles
+* Remove a profile 
+* Remove an owner who violates policy
+ 
+Collaborators: CampsiteController, UserController, Campsite, User 
 
-AdminImagesActivity:-
+### AdminImagesActivity:-
  Responsibility :-
-*     -Browse images 
-*     -Remove an image
- Collaborators: CampsiteController, UserController, Campsite, User 
+* Browse images 
+* Remove an image
+ 
+Collaborators: CampsiteController, UserController, Campsite, User 
 
  
-AdminLogsActivity:-
+### AdminLogsActivity:-
  Responsibility :-
-*     -View notification log 
-*     -View message log
- Collaborators: NotificationController, MessageController, Notification, Message   
+* View notification log 
+* View message log
+ 
+Collaborators: NotificationController, MessageController, Notification, Message   
 
 
 
-DBConnector:-
+### DBConnector:-
+
  Responsibility :-
-*     -Connects to firebase firestore and firebase storage
-    -Collaborators: CampsiteDB, LotteryDB, ReservationDB, UserDB, NotificationDB, MessageDB 
+* Connects to firebase firestore and firebase storage
+    
+ Collaborators: CampsiteDB, LotteryDB, ReservationDB, UserDB, NotificationDB, MessageDB 

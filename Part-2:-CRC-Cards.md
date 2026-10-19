@@ -1,139 +1,166 @@
-## CRC Cards
+### CRC Cards
 
 
-Reservation Cards: 
+## Reservation Cards: 
 
- ReserveActivity:- 
+#  ReserveActivity:- 
 
   Responsibility :-
-* -Decline a lottery win 
-*    -Show available dates after winning
-*    -Choose a campsite and dates when winning a multi-campsite lottery
-*    -Confirm campsite rules before reservation
-*    -Make a reservation
+* Decline a lottery win 
+* Show available dates after winning
+* Choose a campsite and dates when winning a multi-campsite lottery
+* Confirm campsite rules before reservation
+* Make a reservation
 
   Collaborators: ReservationController, LotteryController, Reservation, Campsite, Lottery, ReservationDetailsActivity 
 	
-MyReservationsActivity:-
+# MyReservationsActivity:-
 
- Responsibility :-    
+ Responsibility :- 
+   
 * View active reservations 
-*     -View past reservations
-*     -Cancel a reservation 
-*     -Download a cancellation as CSV
+* View past reservations
+* Cancel a reservation 
+* Download a cancellation as CSV
    Collaborators: ReservationController, Reservation, ReservationDetailsActivity, MessageActivity 
 
-ReservationDetailsActivity:
+# ReservationDetailsActivity:
+
  Responsibility :-
-    -Download a reservation as CSV 
+
+* Download a reservation as CSV 
    Collaborators: ReservationController, Reservation 
 
-	
+# OwnerReservationActivity
 
-
-OwnerReservationActivity
  Responsibility :-
-*     -View booked dates 
-*     -View cancelled reservations 
-*     -Reject a reservation
-*     -View active reservation for my campsites
-*     -View past reservations for campsites
+* View booked dates 
+* View cancelled reservations 
+* Reject a reservation
+* View active reservation for my campsites
+* View past reservations for campsites
    Collaborators: ReservationController, Reservation, Campsite, MessageActivity 
 
 
 
 
-ReservationController:-
+# ReservationController:-
+
  Responsibility :-
- *    -Give a refund
-*     -Check dates are free before reservation
-*     -Move to past
-*     -Send a reservation confirmation
-*     -Send a cancellation confirmation
-*     -Create a CSV file for reservation or cancellation 
+
+* Give a refund
+* Check dates are free before reservation
+* Move to past
+* Send a reservation confirmation
+* Send a cancellation confirmation
+* Create a CSV file for reservation or cancellation 
    Collaborators: ReservationDB, Reservation, Campsite, NotificationController, ReserveActivity, MyReservationsActivity, ReservationDetailsActivity, OwnerReservationsActivity 
 
-ReservationDB:-
+# ReservationDB:-
+
  Responsibility :-
-*     -Adds reservations to firestore
-*     -Updates a reservation status and refund status
-*     -Reads an entrants reservation or the reservations for an owners campsites
-*     -Reads a campsites booked dates
+
+* Adds reservations to firestore
+* Updates a reservation status and refund status
+* Reads an entrants reservation or the reservations for an owners campsites
+* Reads a campsites booked dates
    Collaborators: DBConnector, Reservation, ReservationController 
 
 Reservation
-*  Responsibility :-
 
-User Cards: 
+Responsibility :-
 
-ProfileActivity:-
+## User Cards: 
+
+# ProfileActivity:-
+
  Responsibility :-
-*     -Upload a profile image
-*     -Delete profile
-*     -Opt out of notifications
-*     -Update profile
+
+* Upload a profile image
+* Delete profile
+* Opt out of notifications
+* Update profile
  Collaborators: UserController, User 
 
-PolicyActivity:-
+# PolicyActivity:-
+
  Responsibility :-
-    * -View the app policy and guidelines
+* View the app policy and guidelines
  Collaborators: WelcomeActivity 
 
-WelcomeActivity:-
+# WelcomeActivity:-
+
  Responsibility :- 
-*     -Switch to owner or entrant
+
+* Switch to owner or entrant
  Collaborators: UserController, User, BrowseCampsitesActivity, MyCampsitesActivity, AdminDashboardActivity, ProfileActivity, NotificationActivity, PolicyActivity 
 
-UserController:-
+# UserController:-
+
  Responsibility :-
-*     -Identify user by their device
+
+* Identify user by their device
  Collaborators: UserDB, User, WelcomeActivity, ProfileActivity, AdminDashboardActivity, AdminImagesActivity 
 
-UserDB:-
+# UserDB:-
+
  Responsibility :-
-*     -Adds a user by their device ID , and reads a user by their device ID 
-*     -Updates and deltes users 
-*     -Stores and deltes profiles images in firebase storage 
-*     -Reads all users (for the admin)
+
+* Adds a user by their device ID , and reads a user by their device ID 
+* Updates and deltes users 
+* Stores and deltes profiles images in firebase storage 
+* Reads all users (for the admin)
  Collaborators: DBConnector, User, UserController 
 User
 
-Notification and message Cards:
+## Notification and message Cards:
 
-NotificationActivity:-
+# NotificationActivity:-
+
  Responsibility :-
-*     -View my notifications received (entrant )
+
+* View my notifications received (entrant )
 Collaborators: NotificationController, Notification, ReserveActivity 
 
 MessageActivity:-
+
  Responsibility :-
-*     -Message an entrant who is reserving
+
+* Message an entrant who is reserving
  Collaborators: MessageController, Message 
 
-NotificationController
+# NotificationController
+
  Responsibility :-
-*     -Log every notification for admin logs
-*     -Skip notifications for user who opted out 
-*     -Sends notification to its recipients
-*     -Sends owner’s notification to everyone on the waiting list 
+
+* Log every notification for admin logs
+* Skip notifications for user who opted out 
+* Sends notification to its recipients
+* Sends owner’s notification to everyone on the waiting list 
  Collaborators: NotificationDB, Notification, User, LotteryController, ReservationController, NotificationActivity, WaitingListActivity, AdminLogsActivity 
 
-MessageController:-
+# MessageController:-
+
  Responsibility :-
-*     -Log every message for admin logs
-*     -Sends a message between owner and entrant
+
+* Log every message for admin logs
+* Sends a message between owner and entrant
  Collaborators: MessageDB, Message, MessageActivity, AdminLogsActivity 
 	
-NotificationDB:-
+# NotificationDB:-
+
  Responsibility :-
-*     -Saves notifications to firestore
-*     -Reads notifications by recipient ,by sender , or all of them
+
+* Saves notifications to firestore
+* Reads notifications by recipient ,by sender , or all of them
  Collaborators: DBConnector, Notification, NotificationController  
 
-MessageDB:-
+# MessageDB:-
+
  Responsibility :-
-*     -Saves messages to firestore
-*     -Reads messages from one conversation , or all messages
+
+* Saves messages to firestore
+* Reads messages from one conversation , or all messages
  Collaborators: DBConnector, Message, MessageController 
 
 Notification

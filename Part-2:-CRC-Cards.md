@@ -17,7 +17,7 @@ Reservation Cards:
 MyReservationsActivity:-
 
  Responsibility :-    
-*View active reservations 
+* View active reservations 
 *     -View past reservations
 *     -Cancel a reservation 
 *     -Download a cancellation as CSV

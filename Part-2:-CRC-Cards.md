@@ -202,7 +202,7 @@
 |Keeps the waiting list of entrants||
 |Keeps the  list of winners||
 |Keeps the lottery's status(open, drawn , closed)||
-|
+
 
 
 

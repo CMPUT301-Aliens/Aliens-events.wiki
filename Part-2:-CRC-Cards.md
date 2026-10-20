@@ -26,6 +26,16 @@
 
 
 
+### QRScannerActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Scan QR code and open the campsite | CampsiteController |
+| | CampsiteDetailsActivity |
+
+
+
+
 ## Reservation Cards: 
 
 ###  ReserveActivity:- 

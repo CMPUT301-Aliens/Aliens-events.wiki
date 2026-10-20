@@ -6,23 +6,23 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Search Campsites | CampsiteController |
-| Filter Campsites by location , date , and number of guests | Campsite |
+| Receives input for searching Campsites by keywords | CampsiteController |
+| Receives input for filtering Campsites by location, date, and number of guests | Displays the filtered list of Campsites |
 |Show the filtered list of campsites | Filter |
-|Show campsite summary | CampsitDetailsActivity |
-||QRScannerActivity|
+|Displays summary for each campsite(name, location, maximum occupancy, ratings) | CampsiteDetailsActivity |
+|Allows the user to scan a campsite's promotion QR code by opening the QRScannerActivity|QRScannerActivity|
 
 
 ### CampsiteDetailsActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Show Campsite details | CampsiteController |
-| Show campsite location on map | Campsite |
-|Rate a campsite | LotteryController |
-|Join a lottery waiting list | Rating |
+| Displays the Campsite's details(name,price,maximum occupancy, rules, rating) | CampsiteController |
+| Displays the campsite's location on map | Campsite |
+|Receives input for rating the campsite | LotteryController |
+|Receives input for joining the campsite's lottery waiting list | Rating |
 ||Lottery|
-||QRScannerActivity|
+|Allows the user to open QRScannerActivity|QRScannerActivity|
 
 
 
@@ -30,19 +30,19 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Scan QR code and open the campsite | CampsiteController |
-| | CampsiteDetailsActivity |
+| Scans a campsite's promotional QR code | CampsiteController |
+| Opens the scanned campsite in CampsiteDetailsActivity | CampsiteDetailsActivity |
 
 
 ### OwnerDashboardActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Register a campsite | CampsiteController |
-| View a list of campsites | Campsite |
-| | CampsiteDetailsActivity |
+| Allows the owner to register a campsite in CampsiteEditActivity | CampsiteController |
+| Displays a list of owner's campsites | Campsite |
+| Allows the owner to open a campsite's QR code, lottery, or reservations information| CampsiteEditActivity |
 | | QRCodeActivity |
-||LotteryActivity|
+||LotteryEditActivity|
 ||OwnerReservationsActivity|
 
 
@@ -50,21 +50,21 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Enter a Campsite's details | CampsiteController |
-| Upload promotional images | Campsite |
-| Set campsite map location | |
-| Set campsites availability | |
-|Publish/Post a campsite ||
-| Update campsite details ||
-| View campsite details ||
+| Receives input from owner for a campsite's details | CampsiteController |
+| Receives input to upload promotional images | Campsite |
+| Receives input to set campsite's map location | |
+| Receives input to set campsites available dates | |
+|Receives input to publish/post a campsite ||
+| Receives input to update an existing campsite's details ||
+| Displays campsite details for owner's campsites||
 
 
 ### QRCodeActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Show QR code | CampsiteController |
-| | Campsite |
+| Displays the campsite's QR code for owner to print it | CampsiteController |
+| Receives input to download the QR code as an image| Campsite |
 
 
 ### CampsiteController
@@ -72,14 +72,17 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Generate a unique QR code for a campsite | CampsiteDB |
-| Calculate a campsite's rating after a new rating is added | Campsite |
-|  | Rating|
-|  |Filter |
-| |BrowseCampsiteActivity|
-|  |CampsiteDetailsActivity|
-|  |QRScannerActivity|
-||AdminDashboardActivity|
+| Recalculates a campsite's average rating after a new rating is added | Campsite |
+|  Saves a new rating| Rating|
+| Removes a campsite or a promotional image for the admin |Filter |
+| Validates and saves a new campsite |BrowseCampsiteActivity|
+|  Reads campsites or owner's campsites from CampsiteDB|CampsiteDetailsActivity|
+|  Filters campsites |QRScannerActivity|
+|Searches campsites using keyword|AdminDashboardActivity|
 ||AdminImagesActivity|
+||OwnerDashboardActvity|
+||CampsiteEditActivity|
+||QRCodeActivity|
 
 
 ### CampsiteDB
@@ -87,7 +90,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Adds, updates, reads and deletes campsites in Firebase Firestore database | CampsiteController |
-| Reads all campsites, or owner's camspites | Campsite |
+| Reads all campsites, or an owner's campsites | Campsite |
 | Stores and deletes promotional images in Firebase Firestore database | Rating|
 | Adds and reads ratings |DBConnector |
 
@@ -96,48 +99,50 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keeps a user's ID  | User |
-| Keeps a user's Name |  |
+| Keeps a campsites's ID  | User |
+| Keeps a campsite's Name |  |
 | Keeps a campsite's location | |
-|  Keeps a campsite's maximum occupancy limit||
+|  Keeps a campsite's maximum occupancy ||
 | |Keeps a campsite's price per night|
 |  Keeps a campsite's average rating ||
 |  Keeps a campsite's promotional images||
 |Keeps a campsite's rules and cancellation policy description||
 |Keeps a campsite's Tags||
 |Keeps a list of a campsite's available dates||
-|Keeps a record of camspite's owner||
+|Keeps the campsite's owner||
 |Keeps a campsite's QR code||
-|Keeps a campsite's published status record||
+|Keeps a campsite's published status||
+|Keeps the campsite's co-ordinates||
+|Keeps campsite's description(amenities)||
 
 
 ### Rating
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keeps an entrant's information  | User |
-| Keeps a campsite's details | Campsite |
-| Keeps a campsite's rating score | |
+| Keeps the entrant who gave the rating  | User |
+| Keeps the campsite being rated | Campsite |
+| Keeps a rating score | |
 
-### User
+### Filter
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keeps a campsite's location  | User |
-| Keeps a campsite's list of available dates | Campsite |
-| Keeps details of a campsite's guest limit | |
+| Keeps a location  | User |
+| Keeps a date range | Campsite |
+| Keeps a number of  guests  | |
 
 
 
 ## Lottery Cards
 
-### MyLotteryActivity
+### MyLotteriesActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Leaving a waiting list | LotteryController |
-| View waiting list a entrant has joined form entrants perpective | Lottery |
-| | ReserveActivity |
+| Receives input for leaving a waiting list | LotteryController |
+| Displays the lottiers an entrant has joined and their status | Lottery |
+| Allows the entrant to claim a win in LotteryWinActivity| LotteryWinActivity |
 
 
 
@@ -145,12 +150,12 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Create a lottery for one or more campsite's | LotteryController |
-| Set the registration period  | Campsite |
-| Set the booking period |Lottery |
-| Set a number of winners | |
-|Set the waiting capacity ||
-| Update a lottery ||
+| Receives input for Creating a lottery for one or more campsites | LotteryController |
+| Receives input to set the registration period  | Campsite |
+| Receives input to set the booking period |Lottery |
+| Receives the number of winners | |
+|Receives the waiting list capacity ||
+|Receives input for updating an existing lottery ||
 
 
 
@@ -158,9 +163,9 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Send a notfication to waiting list entrants | LotteryController |
-| View a sent notifcation | NotificationController |
-|View the entrants on a lottery's waiting list| Lottery|
+| Receives input for sending a notification to waiting list entrants | LotteryController |
+| Displays the notifications the owner has sent | NotificationController |
+|Displays the entrants on a lottery's waiting list| Lottery|
 ||Notification|
 
 
@@ -168,14 +173,14 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Select/draw winners when the registration period ends| LotteryDB |
+| Selects/draws winners when the registration period ends| LotteryDB |
 | Check if waiting list is full before letting an entrant join the list | Lottery |
-|Notifiy the winners |NotificationController|
-| Notify the losers |CampsiteDetailsActivity|
-|  |MyLotteryActivity|
-||LotteryEditActivity|
-||WaitingListActivity|
-||ReserveActivity|
+|Notifies the winners using the NotificationController |NotificationController|
+| Notify the losers using NotificationController |CampsiteDetailsActivity|
+| Validates and saves new or edited lotteries |MyLotteriesActivity|
+|Adds or removes entrants from waiting list |LotteryEditActivity|
+|Get the lotteries an entrant has joined and the entrants on a waiting list |LotteryManagementActivity|
+||LotteryWinActivity|
 
 
 ### LotteryDB
@@ -183,8 +188,8 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Adds, updates, reads and deletes lotteries in Firebase Firestore database | LotteryController |
-| Updates lotteries waiting list when an entrant joins or leaves | Lottery |
-|Saves winner and the lottery status|DBConnector|
+| Updates lottery's waiting list when an entrant joins or leaves | Lottery |
+|Saves the winner and the lottery's status|DBConnector|
 |Reads the lotteries a user has joined||
 
 

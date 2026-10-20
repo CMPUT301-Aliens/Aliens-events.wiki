@@ -2,7 +2,7 @@
 
 ## Campsite Cards:
 
-###BrowseCampsiteActivity:-
+### BrowseCampsiteActivity:-
 
 | Responsibilities | Collaborators |
 | --- | --- |

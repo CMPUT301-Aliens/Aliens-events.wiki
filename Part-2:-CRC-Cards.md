@@ -211,217 +211,224 @@
 
 ###  ReserveActivity:- 
 
-  Responsibility :-
-* Decline a lottery win 
-* Show available dates after winning
-* Choose a campsite and dates when winning a multi-campsite lottery
-* Confirm campsite rules before reservation
-* Make a reservation
+ | Responsibilities | Collaborators |
+| Decline a lottery win |ReservationController|
+|Show available dates after winning|LotteryController|
+|Choose a campsite and dates when winning a multi-campsite lottery|Reservation|
+|Confirm campsite rules before reservation|Campsite|
+|Make a reservation|Lottery|
+||ReservationDetailsActivity |
 
-  Collaborators: ReservationController, LotteryController, Reservation, Campsite, Lottery, ReservationDetailsActivity 
 	
 ### MyReservationsActivity:-
 
- Responsibility :- 
-   
-* View active reservations 
-* View past reservations
-* Cancel a reservation 
-* Download a cancellation as CSV
-
-   Collaborators: ReservationController, Reservation, ReservationDetailsActivity, MessageActivity 
+| Responsibilities | Collaborators |  
+|View active reservations|ReservationController| 
+|View past reservations|Reservation|
+|Cancel a reservation |ReservationDetailsActivity|
+|Download a cancellation as CSV|MessageActivity|
+ 
 
 ### ReservationDetailsActivity:
 
- Responsibility :-
-
-* Download a reservation as CSV 
-   Collaborators: ReservationController, Reservation 
+| Responsibilities | Collaborators | 
+|Download a reservation as CSV |ReservationController|
+||Reservation |
 
 ### OwnerReservationActivity
 
- Responsibility :-
-* View booked dates 
-* View cancelled reservations 
-* Reject a reservation
-* View active reservation for my campsites
-* View past reservations for campsites
-
-   Collaborators: ReservationController, Reservation, Campsite, MessageActivity 
-
+|Responsibilities | Collaborators |
+|View booked dates|ReservationController| 
+|View cancelled reservations |Reservation|
+|Reject a reservation|Campsite|
+|View active reservation for my campsites|MessageActivity|
+|View past reservations for campsites||
 
 
 
 ### ReservationController:-
 
- Responsibility :-
+|Responsibilities | Collaborators |
+|Give a refund|ReservationDB|
+|Check dates are free before reservation|Reservation|
+|Move to past|Campsite|
+|Send a reservation confirmation|NotificationController|
+|Send a cancellation confirmation|ReserveActivity|
+|Create a CSV file for reservation or cancellation |MyReservationsActivity|
+||ReservationDetailsActivity|
+||OwnerReservationsActivity|
 
-* Give a refund
-* Check dates are free before reservation
-* Move to past
-* Send a reservation confirmation
-* Send a cancellation confirmation
-* Create a CSV file for reservation or cancellation 
-
-   Collaborators: ReservationDB, Reservation, Campsite, NotificationController, ReserveActivity, MyReservationsActivity, ReservationDetailsActivity, OwnerReservationsActivity 
+ 
 
 ### ReservationDB:-
 
- Responsibility :-
+|Responsibilities | Collaborators |
+|Adds reservations to firestore| DBConnector|
+|Updates a reservation status and refund status|Reservation|
+|Reads an entrants reservation or the reservations for an owners campsites|ReservationController |
+|Reads a campsites booked dates||
 
-* Adds reservations to firestore
-* Updates a reservation status and refund status
-* Reads an entrants reservation or the reservations for an owners campsites
-* Reads a campsites booked dates
 
-   Collaborators: DBConnector, Reservation, ReservationController 
 
 Reservation
 
-Responsibility :-
+|Responsibilities | Collaborators |
 
 ## User Cards: 
 
 ### ProfileActivity:-
 
- Responsibility :-
+ |Responsibilities | Collaborators |
+| Upload a profile image| UserController|
+|Delete profile|User |
+|Opt out of notifications||
+|Update profile||
 
-* Upload a profile image
-* Delete profile
-* Opt out of notifications
-* Update profile
-
- Collaborators: UserController, User 
 
 ### PolicyActivity:-
 
- Responsibility :-
-* View the app policy and guidelines
+ |Responsibilities | Collaborators |
+|View the app policy and guidelines|WelcomeActivity |
 
- Collaborators: WelcomeActivity 
+ Collaborators: 
 
 ### WelcomeActivity:-
 
- Responsibility :- 
+ |Responsibilities | Collaborators |
+|Switch to owner or entrant|UserController|
+||User|
+||BrowseCampsitesActivity|
+||MyCampsitesActivity|
+||AdminDashboardActivity|
+||ProfileActivity|
+||NotificationActivity|
+||PolicyActivity |
 
-* Switch to owner or entrant
-
- Collaborators: UserController, User, BrowseCampsitesActivity, MyCampsitesActivity, AdminDashboardActivity, ProfileActivity, NotificationActivity, PolicyActivity 
 
 ### UserController:-
 
- Responsibility :-
+|Responsibilities | Collaborators |
+| Identify user by their device|UserDB|
+||User|
+||WelcomeActivity|
+||ProfileActivity|
+||AdminDashboardActivity|
+||AdminImagesActivity |
 
-* Identify user by their device
-
- Collaborators: UserDB, User, WelcomeActivity, ProfileActivity, AdminDashboardActivity, AdminImagesActivity 
 
 ### UserDB:-
 
- Responsibility :-
+|Responsibilities | Collaborators | Responsibility :-
+|Adds a user by their device ID , and reads a user by their device ID |DBConnector|
+|Updates and deltes users |User,|
+|Stores and deltes profiles images in firebase storage |UserController|
+|Reads all users (for the admin)||
 
-* Adds a user by their device ID , and reads a user by their device ID 
-* Updates and deltes users 
-* Stores and deltes profiles images in firebase storage 
-* Reads all users (for the admin)
-
- Collaborators: DBConnector, User, UserController 
 
 
 ## Notification and message Cards:
 
 ### NotificationActivity:-
 
- Responsibility :-
+ |Responsibilities | Collaborators | 
+|View my notifications received (entrant )|Notification|
+||NotificationController|
+||ReserveActivity|
 
-* View my notifications received (entrant )
-
-Collaborators: NotificationController, Notification, ReserveActivity 
 
 ### MessageActivity:-
 
- Responsibility :-
+ |Responsibilities | Collaborators | 
+|Message an entrant who is reserving|MessageController|
+||Message |
 
-* Message an entrant who is reserving
-
- Collaborators: MessageController, Message 
 
 ### NotificationController
 
- Responsibility :-
-
-* Log every notification for admin logs
-* Skip notifications for user who opted out 
-* Sends notification to its recipients
-* Sends owner’s notification to everyone on the waiting list
+|Responsibilities | Collaborators | 
+|Log every notification for admin logs|NotificationDB|
+|Skip notifications for user who opted out |Notification|
+|Sends notification to its recipients|User|
+|Sends owner’s notification to everyone on the waiting list|User|
+||LotteryController|
+||ReservationController|
+|| NotificationActivity|
+||WaitingListActivity,|
+||AdminLogsActivity |
  
- Collaborators: NotificationDB, Notification, User, LotteryController, ReservationController, NotificationActivity, WaitingListActivity, AdminLogsActivity 
 
 ### MessageController:-
 
- Responsibility :-
-
-* Log every message for admin logs
-* Sends a message between owner and entrant
+|Responsibilities | Collaborators | 
+|Log every message for admin logs|MessageDB|
+|Sends a message between owner and entrant|Message|
+||MessageActivity|
+||AdminLogsActivity |
  
-Collaborators: MessageDB, Message, MessageActivity, AdminLogsActivity 
 	
 ### NotificationDB:-
 
- Responsibility :-
+|Responsibilities | Collaborators | 
+| Saves notifications to firestore|DBConnector|
+|Reads notifications by recipient ,by sender , or all of them|Notification|
+||NotificationController |
 
-* Saves notifications to firestore
-* Reads notifications by recipient ,by sender , or all of them
  
-Collaborators: DBConnector, Notification, NotificationController  
 
 ### MessageDB:-
 
- Responsibility :-
-
-* Saves messages to firestore
-* Reads messages from one conversation , or all messages
+|Responsibilities | Collaborators |
+|Saves messages to firestore|DBConnector|
+|Reads messages from one conversation , or all messages|Message|
+||MessageController |
  
-Collaborators: DBConnector, Message, MessageController 
 
 Notification
- Responsibility :-
+ |Responsibilities | Collaborators |
 
 Message:-
-Responsibility :-
+|Responsibilities | Collaborators |
 
 Admin Cards: 
 
 ### AdminDashboardActivity:-
- Responsibility :-
-* Browse campsites 
-* Remove a campsite
-* Browse profiles
-* Remove a profile 
-* Remove an owner who violates policy
+ |Responsibilities | Collaborators |
+|Browse campsites |CampsiteController|
+|Remove a campsite|UserController|
+| Browse profiles|Campsite|
+|Remove a profile | User |
+|Remove an owner who violates policy||
  
-Collaborators: CampsiteController, UserController, Campsite, User 
+
 
 ### AdminImagesActivity:-
- Responsibility :-
-* Browse images 
-* Remove an image
+ |Responsibilities | Collaborators |
+| Browse images |CampsiteController|
+| Remove an image|UserController|
+||Campsite|
+||User |
  
-Collaborators: CampsiteController, UserController, Campsite, User 
 
  
 ### AdminLogsActivity:-
- Responsibility :-
-* View notification log 
-* View message log
+ |Responsibilities | Collaborators |
+|View notification log |NotificationController,|
+|View message log| MessageController|
+||Notification|
+|| Message|
  
-Collaborators: NotificationController, MessageController, Notification, Message   
+ 
 
 
 
 ### DBConnector:-
 
- Responsibility :-
-* Connects to firebase firestore and firebase storage
+ |Responsibilities | Collaborators |
+|Connects to firebase firestore and firebase storage|CampsiteDB|
+||LotteryDB|
+||ReservationDB|
+||UserDB|
+||NotificationDB|
+||MessageDB |
     
- Collaborators: CampsiteDB, LotteryDB, ReservationDB, UserDB, NotificationDB, MessageDB 
+

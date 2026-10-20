@@ -8,7 +8,7 @@ campsite owner screens:
 <img width="800" height="800" alt="Group 3_ Campsite Owner Screens (7 Screens)" src="https://github.com/user-attachments/assets/747111b3-0396-4d20-8826-fd9307fadc9c" />
 
 admin screens:
-<img width="800" height="800" alt="Group 4_" src="https://github.com/user-attachments/assets/9d87e94d-b91b-41ca-9e2e-d59912d05799" />
+<img width="1064" height="900" alt="Screenshot 2026-10-20 at 1 01 59 PM" src="https://github.com/user-attachments/assets/05e3305b-1891-4b60-b877-6092286742f5" />
 
 ## Storyboards
 User storyboard:
@@ -18,4 +18,6 @@ Campsite owner storyboard:
 
 
 Admin storyboard:
+<img width="820" height="814" alt="Screenshot 2026-10-20 at 1 01 28 PM" src="https://github.com/user-attachments/assets/ed83c8bc-18ea-4662-a053-fc159ee50044" />
+
 

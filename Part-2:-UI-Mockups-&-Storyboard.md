@@ -12,5 +12,5 @@ admin screens:
 
 ## Storyboards
 User storyboard:
-<img width="1000" height="1000" alt="Group 13 (1)" src="https://github.com/user-attachments/assets/14dd77b6-15f9-416c-ab45-e2f7fbd273d2" />
+<img width="1000" height="1000" alt="User storyboard" src="https://github.com/user-attachments/assets/00a0cceb-6381-4fe2-858f-a3aa4aaa8c40" />
 

@@ -14,3 +14,8 @@ admin screens:
 User storyboard:
 <img width="1000" height="1000" alt="User storyboard" src="https://github.com/user-attachments/assets/00a0cceb-6381-4fe2-858f-a3aa4aaa8c40" />
 
+Campsite owner storyboard:
+
+
+Admin storyboard:
+

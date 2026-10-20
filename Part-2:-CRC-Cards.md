@@ -46,6 +46,26 @@
 ||OwnerReservationsActivity|
 
 
+### CampsiteEditActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Enter a Campsite's details | CampsiteController |
+| Upload promotional images | Campsite |
+| Set campsite map location | |
+| Set campsites availability | |
+|Publish/Post a campsite ||
+| Update campsite details ||
+| View campsite details ||
+
+
+### QRCodeActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Show QR code | CampsiteController |
+| | Campsite |
+
 
 
 ## Reservation Cards: 

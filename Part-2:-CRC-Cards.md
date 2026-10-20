@@ -67,6 +67,31 @@
 | | Campsite |
 
 
+### CampsiteController:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Generate a unique QR code for a campsite | CampsiteDB |
+| Calculate a campsite's rating after a new rating is added | Campsite |
+|  | Rating|
+|  |Filter |
+| |BrowseCampsiteActivity|
+|  |CampsiteDetailsActivity|
+|  |QRScannerActivity|
+||AdminDashboardActivity|
+||AdminImagesActivity|
+
+
+### CampsiteDB:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Adds, updates, reads and deletes campsites in Firebase Firestore database | CampsiteController |
+| Reads all campsites, or owner's camspites | Campsite |
+| Stores and deletes promotional images in Firebase Firestore database | Rating|
+| Adds and reads ratings |DBConnector |
+
+
 
 ## Reservation Cards: 
 

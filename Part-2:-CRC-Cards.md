@@ -202,10 +202,10 @@
 | Keeps a lottery's owner |  Campsite |
 | Keeps the registration period | |
 |  Keeps the booking period||
-| |Keeps the number of winners|
+|Keeps the number of winners| |
 |  Keeps the waiting list capacity||
 |Keeps the waiting list of entrants||
-|Keeps the  list of winners||
+|Keeps the list of winners||
 |Keeps the lottery's status(open, drawn , closed)||
 
 

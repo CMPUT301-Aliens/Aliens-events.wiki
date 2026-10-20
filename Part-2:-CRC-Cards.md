@@ -128,8 +128,8 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keeps a location  | User |
-| Keeps a date range | Campsite |
+| Keeps a location  | |
+| Keeps a date range | |
 | Keeps a number of  guests  | |
 
 

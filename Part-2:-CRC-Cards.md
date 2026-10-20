@@ -1,8 +1,8 @@
 # CRC Cards
 
-## Campsite Cards:
+## Campsite Cards
 
-### BrowseCampsiteActivity:-
+### BrowseCampsiteActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -13,7 +13,7 @@
 ||QRScannerActivity|
 
 
-### CampsiteDetailsActivity:-
+### CampsiteDetailsActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -26,7 +26,7 @@
 
 
 
-### QRScannerActivity:-
+### QRScannerActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -34,7 +34,7 @@
 | | CampsiteDetailsActivity |
 
 
-### MyCampsiteActivity:-
+### MyCampsiteActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -46,7 +46,7 @@
 ||OwnerReservationsActivity|
 
 
-### CampsiteEditActivity:-
+### CampsiteEditActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -59,7 +59,7 @@
 | View campsite details ||
 
 
-### QRCodeActivity:-
+### QRCodeActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -67,7 +67,7 @@
 | | Campsite |
 
 
-### CampsiteController:-
+### CampsiteController
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -82,7 +82,7 @@
 ||AdminImagesActivity|
 
 
-### CampsiteDB:-
+### CampsiteDB
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -92,7 +92,7 @@
 | Adds and reads ratings |DBConnector |
 
 
-### Campsite:-
+### Campsite
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -111,7 +111,7 @@
 |Keeps a campsite's published status record||
 
 
-### Rating:-
+### Rating
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -119,7 +119,7 @@
 | Keeps a campsite's details | Campsite |
 | Keeps a campsite's rating score | |
 
-### User:-
+### User
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -129,9 +129,9 @@
 
 
 
-## Lottery Cards:
+## Lottery Cards
 
-### MyLotteryActivity:-
+### MyLotteryActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -141,7 +141,7 @@
 
 
 
-### LotteryEditActivity:-
+### LotteryEditActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -154,7 +154,7 @@
 
 
 
-### WaitingListActivity:-
+### WaitingListActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -164,7 +164,7 @@
 ||Notification|
 
 
-### LotteryController:-
+### LotteryController
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -178,7 +178,7 @@
 ||ReserveActivity|
 
 
-### LotteryDB:-
+### LotteryDB
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -189,7 +189,7 @@
 
 
 
-### Lottery:-
+### Lottery
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -207,9 +207,9 @@
 
 
 
-## Reservation Cards: 
+## Reservation Cards 
 
-###  ReserveActivity:- 
+###  ReserveActivity
 
  | Responsibilities | Collaborators |
 | --- | --- |
@@ -221,7 +221,7 @@
 ||ReservationDetailsActivity |
 
 	
-### MyReservationsActivity:-
+### MyReservationsActivity
 
 | Responsibilities | Collaborators | 
 | --- | --- | 
@@ -231,7 +231,7 @@
 |Download a cancellation as CSV|MessageActivity|
  
 
-### ReservationDetailsActivity:
+### ReservationDetailsActivity
 
 | Responsibilities | Collaborators |
 | --- | --- | 
@@ -250,7 +250,7 @@
 
 
 
-### ReservationController:-
+### ReservationController
 
 |Responsibilities | Collaborators |
 | --- | --- |
@@ -265,7 +265,7 @@
 
  
 
-### ReservationDB:-
+### ReservationDB
 
 |Responsibilities | Collaborators |
 | --- | --- |
@@ -281,9 +281,9 @@ Reservation
 |Responsibilities | Collaborators |
 | --- | --- |
 
-## User Cards: 
+## User Cards
 
-### ProfileActivity:-
+### ProfileActivity
 
  |Responsibilities | Collaborators |
 | --- | --- |
@@ -293,15 +293,15 @@ Reservation
 |Update profile||
 
 
-### PolicyActivity:-
+### PolicyActivity
 
  |Responsibilities | Collaborators |
 | --- | --- |
 |View the app policy and guidelines|WelcomeActivity |
 
- Collaborators: 
+ Collaborators
 
-### WelcomeActivity:-
+### WelcomeActivity
 
  |Responsibilities | Collaborators |
 | --- | --- |
@@ -315,7 +315,7 @@ Reservation
 ||PolicyActivity |
 
 
-### UserController:-
+### UserController
 
 |Responsibilities | Collaborators |
 | --- | --- |
@@ -327,7 +327,7 @@ Reservation
 ||AdminImagesActivity |
 
 
-### UserDB:-
+### UserDB
 
 |Responsibilities | Collaborators | 
 | --- | --- |
@@ -338,9 +338,9 @@ Reservation
 
 
 
-## Notification and message Cards:
+## Notification and message Cards
 
-### NotificationActivity:-
+### NotificationActivity
 
  |Responsibilities | Collaborators | 
 | --- | --- |
@@ -349,7 +349,7 @@ Reservation
 ||ReserveActivity|
 
 
-### MessageActivity:-
+### MessageActivity
 
  |Responsibilities | Collaborators | 
 | --- | --- |
@@ -372,7 +372,7 @@ Reservation
 ||AdminLogsActivity |
  
 
-### MessageController:-
+### MessageController
 
 |Responsibilities | Collaborators | 
 | --- | --- |
@@ -382,7 +382,7 @@ Reservation
 ||AdminLogsActivity |
  
 	
-### NotificationDB:-
+### NotificationDB
 
 |Responsibilities | Collaborators | 
 | --- | --- |
@@ -392,7 +392,7 @@ Reservation
 
  
 
-### MessageDB:-
+### MessageDB
 
 |Responsibilities | Collaborators |
 | --- | --- |
@@ -405,13 +405,13 @@ Notification
  |Responsibilities | Collaborators |
 | --- | --- |
 
-Message:-
+Message
 |Responsibilities | Collaborators |
 | --- | --- |
 
-Admin Cards: 
+Admin Cards
 
-### AdminDashboardActivity:-
+### AdminDashboardActivity
  |Responsibilities | Collaborators |
 | --- | --- |
 |Browse campsites |CampsiteController|
@@ -422,7 +422,7 @@ Admin Cards:
  
 
 
-### AdminImagesActivity:-
+### AdminImagesActivity
  |Responsibilities | Collaborators |
 | --- | --- |
 | Browse images |CampsiteController|
@@ -432,7 +432,7 @@ Admin Cards:
  
 
  
-### AdminLogsActivity:-
+### AdminLogsActivity
  |Responsibilities | Collaborators |
 | --- | --- |
 |View notification log |NotificationController,|
@@ -444,7 +444,7 @@ Admin Cards:
 
 
 
-### DBConnector:-
+### DBConnector
 
  |Responsibilities | Collaborators |
 | --- | --- |

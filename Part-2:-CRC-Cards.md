@@ -218,11 +218,11 @@
 
  | Responsibilities | Collaborators |
 | --- | --- |
-| Decline a lottery win |ReservationController|
-|Show available dates after winning|LotteryController|
-|Choose a campsite and dates when winning a multi-campsite lottery|Reservation|
-|Confirm campsite rules before reservation|Campsite|
-|Make a reservation|Lottery|
+| Receives input for declining a lottery win |ReservationController|
+|Displays the available dates after winning|LotteryController|
+|Receives input for Choosing a campsite and dates when winning a multi-campsite lottery|Reservation|
+|Asks the entrant to Confirm the campsite rules before reserving|Campsite|
+|Receives input for Making a reservation|Lottery|
 ||ReservationDetailsActivity |
 
 	
@@ -230,28 +230,32 @@
 
 | Responsibilities | Collaborators | 
 | --- | --- | 
-|View active reservations|ReservationController| 
-|View past reservations|Reservation|
-|Cancel a reservation |ReservationDetailsActivity|
-|Download a cancellation as CSV|MessageActivity|
+|Displays entrant's active reservations|ReservationController| 
+| Displays entrant's past reservations|Reservation|
+|Receives input for cancelling a reservation |ReservationDetailsActivity|
+|Receives input for downloading a cancellation as CSV|MessageActivity|
+|Allows an entrant to open a reservation in ReservationDetailsActivity||
+|Allows the entrant to message the owner in MessageActivity||
  
 
 ### ReservationDetailsActivity
 
 | Responsibilities | Collaborators |
 | --- | --- | 
-|Download a reservation as CSV |ReservationController|
-||Reservation |
+|Receives input for downloading a reservation as CSV |ReservationController|
+|Displays the reservation confrimation and booking refrence |Reservation |
+|Displays the booking details||
 
 ### OwnerReservationActivity
 
 |Responsibilities | Collaborators |
 | --- | --- |
-|View booked dates|ReservationController| 
-|View cancelled reservations |Reservation|
-|Reject a reservation|Campsite|
-|View active reservation for my campsites|MessageActivity|
-|View past reservations for campsites||
+|Displays the booked dates for the owner's campsites |ReservationController| 
+|Displays the cancelled reservations  for the owner's campsites|Reservation|
+|Receives input for rejecting a reservation|Campsite|
+|Displays the active reservation for my campsites for the owner's campsites|MessageActivity|
+|Displays the  past reservations for campsites for the owner's campsites||
+|Allows owner to message a guest in MessageActivity| |
 
 
 
@@ -259,14 +263,14 @@
 
 |Responsibilities | Collaborators |
 | --- | --- |
-|Give a refund|ReservationDB|
-|Check dates are free before reservation|Reservation|
-|Move to past|Campsite|
-|Send a reservation confirmation|NotificationController|
-|Send a cancellation confirmation|ReserveActivity|
-|Create a CSV file for reservation or cancellation |MyReservationsActivity|
-||ReservationDetailsActivity|
-||OwnerReservationsActivity|
+|Marks a rejected reservation as a refund|ReservationDB|
+|Check the dates are free before reserving|Reservation|
+|Marks a reservation past after it's dates have passed|Campsite|
+|Sends a reservation confirmation using NOtificationController|NotificationController|
+|Sends a cancellation confirmation using NotificationController|LotteryWinActivity|
+|Creates a CSV file of a reservation or cancellation |MyReservationsActivity|
+|Saves a new reservation|ReservationDetailsActivity|
+|Cancels or rejects a reservation|OwnerReservationsActivity|
 
  
 
@@ -275,16 +279,24 @@
 |Responsibilities | Collaborators |
 | --- | --- |
 |Adds reservations to firestore| DBConnector|
-|Updates a reservation status and refund status|Reservation|
-|Reads an entrants reservation or the reservations for an owners campsites|ReservationController |
-|Reads a campsites booked dates||
+|Updates a reservation's status (cancelled,rejected,past) and refund status|Reservation|
+|Reads an entrant's reservations or the reservations for an owner's campsites|ReservationController |
+|Reads a campsite's booked dates||
 
 
 
-Reservation
+### Reservation
 
 |Responsibilities | Collaborators |
 | --- | --- |
+|Keeps the entrant who made the reservation|User|
+|Keeps the reserved campsite |Campsite|
+|Keeps the reserved dates||
+|Keeps the number of guests||
+|Keeps the reservation's status(active,past,cancelled)||
+|Keeps whether the entrant accepted the campsite rules||
+|Keeps the refund status||
+
 
 ## User Cards
 
@@ -292,31 +304,32 @@ Reservation
 
  |Responsibilities | Collaborators |
 | --- | --- |
-| Upload a profile image| UserController|
-|Delete profile|User |
-|Opt out of notifications||
-|Update profile||
+| Receives input for uploading a profile image| UserController|
+|Receives input for deleting a profile|User |
+|Receives input for opting out of notifications||
+|Receives input for updating a profile||
 
 
 ### PolicyActivity
 
  |Responsibilities | Collaborators |
 | --- | --- |
-|View the app policy and guidelines|WelcomeActivity |
+|Displays the app policy and guidelines|WelcomeActivity |
+|Allows the user to go back to the WelcomeActvity screen| |
 
- Collaborators
+ 
 
 ### WelcomeActivity
 
  |Responsibilities | Collaborators |
 | --- | --- |
-|Switch to owner or entrant|UserController|
-||User|
-||BrowseCampsitesActivity|
-||MyCampsitesActivity|
+|Receives input to switch between owner, entrant or admin |UserController|
+|Displays the sign in application|User|
+|Allows the user to switch between screens|BrowseCampsitesActivity|
+||OwnerDashboardActivity|
 ||AdminDashboardActivity|
 ||ProfileActivity|
-||NotificationActivity|
+||NotificationInboxActivity|
 ||PolicyActivity |
 
 
@@ -325,11 +338,11 @@ Reservation
 |Responsibilities | Collaborators |
 | --- | --- |
 | Identify user by their device|UserDB|
-||User|
-||WelcomeActivity|
-||ProfileActivity|
-||AdminDashboardActivity|
-||AdminImagesActivity |
+|Validates and saves profile changes|User|
+|Saves the user's notification preference to turn on/off|WelcomeActivity|
+|Deletes a profile |ProfileActivity|
+|Switches the user's modes between admin, entrant or owner|AdminDashboardActivity|
+|Get all profiles or removes profiles, owners or images|AdminImagesActivity |
 
 
 ### UserDB
@@ -337,9 +350,21 @@ Reservation
 |Responsibilities | Collaborators | 
 | --- | --- |
 |Adds a user by their device ID , and reads a user by their device ID |DBConnector|
-|Updates and deltes users |User,|
-|Stores and deltes profiles images in firebase storage |UserController|
+|Updates and deletes users |User|
+|Stores and deletes profile images in firebase storage |UserController|
 |Reads all users (for the admin)||
+
+### User
+
+|Responsibilities | Collaborators |
+| --- | --- |
+|Keeps the user's device ID||
+| Keeps the user's name||
+|Keeps the user's email||
+|Keeps the user's phone number||
+|Keeps the user's profile image||
+|Keeps the user's notification preference||
+|Keeps the user's role(entrant, owner, admin)||
 
 
 
@@ -349,31 +374,30 @@ Reservation
 
  |Responsibilities | Collaborators | 
 | --- | --- |
-|View my notifications received (entrant )|Notification|
-||NotificationController|
-||ReserveActivity|
+|Displays the notifications the user has received |Notification|
+|Allows the user to open LotteryWinActivity from win notification |NotificationController|
+||LotteryWinActivity|
 
 
 ### MessageActivity
 
  |Responsibilities | Collaborators | 
 | --- | --- |
-|Message an entrant who is reserving|MessageController|
-||Message |
+|Receives input for sending a message|MessageController|
+|Displays the conversation between the owner and the entrant |Message |
 
 
 ### NotificationController
 
 |Responsibilities | Collaborators | 
 | --- | --- |
-|Log every notification for admin logs|NotificationDB|
-|Skip notifications for user who opted out |Notification|
-|Sends notification to its recipients|User|
-|Sends owner’s notification to everyone on the waiting list|User|
-||LotteryController|
-||ReservationController|
-|| NotificationActivity|
-||WaitingListActivity,|
+|Records every notification for admin logs|NotificationDB|
+|Skip users who have opted out of notifications |Notification|
+|Sends a notification to its recipients|User|
+|Sends an owner’s notification to everyone on a lottery's waiting list|LotteryController|
+|Gets a user's received notifications, an owner's sent notifications , or all notifications |ReservationController|
+|| NotificationInboxActivity|
+||LotteryManagementActivity,|
 ||AdminLogsActivity |
  
 
@@ -381,10 +405,10 @@ Reservation
 
 |Responsibilities | Collaborators | 
 | --- | --- |
-|Log every message for admin logs|MessageDB|
-|Sends a message between owner and entrant|Message|
-||MessageActivity|
-||AdminLogsActivity |
+|Records every message for admin logs|MessageDB|
+|Sends a message between  an owner and an entrant|Message|
+|Get the messages for one conversation|MessageActivity|
+|Gets all messages for the admin|AdminLogsActivity |
  
 	
 ### NotificationDB
@@ -392,7 +416,7 @@ Reservation
 |Responsibilities | Collaborators | 
 | --- | --- |
 | Saves notifications to firestore|DBConnector|
-|Reads notifications by recipient ,by sender , or all of them|Notification|
+|Reads notifications by recipient,by sender, or all of them|Notification|
 ||NotificationController |
 
  
@@ -409,29 +433,40 @@ Reservation
 Notification
  |Responsibilities | Collaborators |
 | --- | --- |
+|Keeps the sender|User|
+|Keeps the recipients||Lottery
+|Keeps the message|Reservation|
+|Keeps the type(won, lost, reservation confirmation, cancellation, confirmed, owner announcement)||
+| Keeps the timestamp||
+
 
 Message
 |Responsibilities | Collaborators |
 | --- | --- |
+|Keeps the sender|User|
+|Keeps the receiver|Reservation|
+|Keeps the text||
+|Keeps the timestamp||
+
 
 Admin Cards
 
 ### AdminDashboardActivity
  |Responsibilities | Collaborators |
 | --- | --- |
-|Browse campsites |CampsiteController|
-|Remove a campsite|UserController|
-| Browse profiles|Campsite|
-|Remove a profile | User |
-|Remove an owner who violates policy||
+|Displays all registered campsites campsites |CampsiteController|
+|Receives input for Removing a campsite|UserController|
+| Displays all profiles|Campsite|
+|Receives input for Removing a profile | User |
+|Receives input for Removing an owner who violates policy||
  
 
 
 ### AdminImagesActivity
  |Responsibilities | Collaborators |
 | --- | --- |
-| Browse images |CampsiteController|
-| Remove an image|UserController|
+| Displays all uploaded images |CampsiteController|
+| Receives input for Removing an image|UserController|
 ||Campsite|
 ||User |
  
@@ -440,8 +475,8 @@ Admin Cards
 ### AdminLogsActivity
  |Responsibilities | Collaborators |
 | --- | --- |
-|View notification log |NotificationController,|
-|View message log| MessageController|
+|Displays the log of all notifications |NotificationController|
+|Displays the log of all messages| MessageController|
 ||Notification|
 || Message|
  
@@ -453,7 +488,7 @@ Admin Cards
 
  |Responsibilities | Collaborators |
 | --- | --- |
-|Connects to firebase firestore and firebase storage|CampsiteDB|
+|Connects to Firebase Firestore storage | CampsiteDB |
 ||LotteryDB|
 ||ReservationDB|
 ||UserDB|

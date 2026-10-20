@@ -34,6 +34,18 @@
 | | CampsiteDetailsActivity |
 
 
+### MyCampsiteActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Register a campsite | CampsiteController |
+| View a list of campsites | Campsite |
+| | CampsiteDetailsActivity |
+| | QRCodeActivity |
+||LotteryActivity|
+||OwnerReservationsActivity|
+
+
 
 
 ## Reservation Cards: 

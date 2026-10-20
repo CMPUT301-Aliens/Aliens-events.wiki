@@ -212,6 +212,7 @@
 ###  ReserveActivity:- 
 
  | Responsibilities | Collaborators |
+| --- | --- |
 | Decline a lottery win |ReservationController|
 |Show available dates after winning|LotteryController|
 |Choose a campsite and dates when winning a multi-campsite lottery|Reservation|
@@ -222,7 +223,8 @@
 	
 ### MyReservationsActivity:-
 
-| Responsibilities | Collaborators |  
+| Responsibilities | Collaborators | 
+| --- | --- | 
 |View active reservations|ReservationController| 
 |View past reservations|Reservation|
 |Cancel a reservation |ReservationDetailsActivity|
@@ -231,13 +233,15 @@
 
 ### ReservationDetailsActivity:
 
-| Responsibilities | Collaborators | 
+| Responsibilities | Collaborators |
+| --- | --- | 
 |Download a reservation as CSV |ReservationController|
 ||Reservation |
 
 ### OwnerReservationActivity
 
 |Responsibilities | Collaborators |
+| --- | --- |
 |View booked dates|ReservationController| 
 |View cancelled reservations |Reservation|
 |Reject a reservation|Campsite|
@@ -249,6 +253,7 @@
 ### ReservationController:-
 
 |Responsibilities | Collaborators |
+| --- | --- |
 |Give a refund|ReservationDB|
 |Check dates are free before reservation|Reservation|
 |Move to past|Campsite|
@@ -263,6 +268,7 @@
 ### ReservationDB:-
 
 |Responsibilities | Collaborators |
+| --- | --- |
 |Adds reservations to firestore| DBConnector|
 |Updates a reservation status and refund status|Reservation|
 |Reads an entrants reservation or the reservations for an owners campsites|ReservationController |
@@ -273,12 +279,14 @@
 Reservation
 
 |Responsibilities | Collaborators |
+| --- | --- |
 
 ## User Cards: 
 
 ### ProfileActivity:-
 
  |Responsibilities | Collaborators |
+| --- | --- |
 | Upload a profile image| UserController|
 |Delete profile|User |
 |Opt out of notifications||
@@ -288,6 +296,7 @@ Reservation
 ### PolicyActivity:-
 
  |Responsibilities | Collaborators |
+| --- | --- |
 |View the app policy and guidelines|WelcomeActivity |
 
  Collaborators: 
@@ -295,6 +304,7 @@ Reservation
 ### WelcomeActivity:-
 
  |Responsibilities | Collaborators |
+| --- | --- |
 |Switch to owner or entrant|UserController|
 ||User|
 ||BrowseCampsitesActivity|
@@ -308,6 +318,7 @@ Reservation
 ### UserController:-
 
 |Responsibilities | Collaborators |
+| --- | --- |
 | Identify user by their device|UserDB|
 ||User|
 ||WelcomeActivity|
@@ -318,7 +329,8 @@ Reservation
 
 ### UserDB:-
 
-|Responsibilities | Collaborators | Responsibility :-
+|Responsibilities | Collaborators | 
+| --- | --- |
 |Adds a user by their device ID , and reads a user by their device ID |DBConnector|
 |Updates and deltes users |User,|
 |Stores and deltes profiles images in firebase storage |UserController|
@@ -331,6 +343,7 @@ Reservation
 ### NotificationActivity:-
 
  |Responsibilities | Collaborators | 
+| --- | --- |
 |View my notifications received (entrant )|Notification|
 ||NotificationController|
 ||ReserveActivity|
@@ -339,6 +352,7 @@ Reservation
 ### MessageActivity:-
 
  |Responsibilities | Collaborators | 
+| --- | --- |
 |Message an entrant who is reserving|MessageController|
 ||Message |
 
@@ -346,6 +360,7 @@ Reservation
 ### NotificationController
 
 |Responsibilities | Collaborators | 
+| --- | --- |
 |Log every notification for admin logs|NotificationDB|
 |Skip notifications for user who opted out |Notification|
 |Sends notification to its recipients|User|
@@ -360,6 +375,7 @@ Reservation
 ### MessageController:-
 
 |Responsibilities | Collaborators | 
+| --- | --- |
 |Log every message for admin logs|MessageDB|
 |Sends a message between owner and entrant|Message|
 ||MessageActivity|
@@ -369,6 +385,7 @@ Reservation
 ### NotificationDB:-
 
 |Responsibilities | Collaborators | 
+| --- | --- |
 | Saves notifications to firestore|DBConnector|
 |Reads notifications by recipient ,by sender , or all of them|Notification|
 ||NotificationController |
@@ -378,6 +395,7 @@ Reservation
 ### MessageDB:-
 
 |Responsibilities | Collaborators |
+| --- | --- |
 |Saves messages to firestore|DBConnector|
 |Reads messages from one conversation , or all messages|Message|
 ||MessageController |
@@ -385,14 +403,17 @@ Reservation
 
 Notification
  |Responsibilities | Collaborators |
+| --- | --- |
 
 Message:-
 |Responsibilities | Collaborators |
+| --- | --- |
 
 Admin Cards: 
 
 ### AdminDashboardActivity:-
  |Responsibilities | Collaborators |
+| --- | --- |
 |Browse campsites |CampsiteController|
 |Remove a campsite|UserController|
 | Browse profiles|Campsite|
@@ -403,6 +424,7 @@ Admin Cards:
 
 ### AdminImagesActivity:-
  |Responsibilities | Collaborators |
+| --- | --- |
 | Browse images |CampsiteController|
 | Remove an image|UserController|
 ||Campsite|
@@ -412,6 +434,7 @@ Admin Cards:
  
 ### AdminLogsActivity:-
  |Responsibilities | Collaborators |
+| --- | --- |
 |View notification log |NotificationController,|
 |View message log| MessageController|
 ||Notification|
@@ -424,6 +447,7 @@ Admin Cards:
 ### DBConnector:-
 
  |Responsibilities | Collaborators |
+| --- | --- |
 |Connects to firebase firestore and firebase storage|CampsiteDB|
 ||LotteryDB|
 ||ReservationDB|

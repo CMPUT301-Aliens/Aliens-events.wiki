@@ -103,7 +103,7 @@
 | Keeps a campsite's name |  |
 | Keeps a campsite's location | |
 |  Keeps a campsite's maximum occupancy ||
-| |Keeps a campsite's price per night|
+|Keeps a campsite's price per night| |
 |  Keeps a campsite's average rating ||
 |  Keeps a campsite's promotional images||
 |Keeps a campsite's rules and cancellation policy description||

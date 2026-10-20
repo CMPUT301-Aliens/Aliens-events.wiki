@@ -92,6 +92,45 @@
 | Adds and reads ratings |DBConnector |
 
 
+### Campsite:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keeps a user's ID  | User |
+| Keeps a user's Name |  |
+| Keeps a campsite's location | |
+|  Keeps a campsite's maximum occupancy limit||
+| |Keeps a campsite's price per night|
+|  Keeps a campsite's average rating ||
+|  Keeps a campsite's promotional images||
+|Keeps a campsite's rules and cancellation policy description||
+|Keeps a campsite's Tags||
+|Keeps a list of a campsite's available dates||
+|Keeps a record of camspite's owner||
+|Keeps a campsite's QR code||
+|Keeps a campsite's published status record||
+
+
+### Rating:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keeps an entrant's information  | User |
+| Keeps a campsite's details | Campsite |
+| Keeps a campsite's rating score | |
+
+### User:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keeps a campsite's location  | User |
+| Keeps a campsite's list of available dates | Campsite |
+| Keeps details of a campsite's guest limit | |
+
+
+
+
+
 
 ## Reservation Cards: 
 

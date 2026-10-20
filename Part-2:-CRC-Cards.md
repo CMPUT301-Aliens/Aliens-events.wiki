@@ -129,6 +129,81 @@
 
 
 
+## Lottery Cards:
+
+### MyLotteryActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Leaving a waiting list | LotteryController |
+| View waiting list a entrant has joined form entrants perpective | Lottery |
+| | ReserveActivity |
+
+
+
+### LotteryEditActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Create a lottery for one or more campsite's | LotteryController |
+| Set the registration period  | Campsite |
+| Set the booking period |Lottery |
+| Set a number of winners | |
+|Set the waiting capacity ||
+| Update a lottery ||
+
+
+
+### WaitingListActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Send a notfication to waiting list entrants | LotteryController |
+| View a sent notifcation | NotificationController |
+|View the entrants on a lottery's waiting list| Lottery|
+||Notification|
+
+
+### LotteryController:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Select/draw winners when the registration period ends| LotteryDB |
+| Check if waiting list is full before letting an entrant join the list | Lottery |
+|Notifiy the winners |NotificationController|
+| Notify the losers |CampsiteDetailsActivity|
+|  |MyLotteryActivity|
+||LotteryEditActivity|
+||WaitingListActivity|
+||ReserveActivity|
+
+
+### LotteryDB:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Adds, updates, reads and deletes lotteries in Firebase Firestore database | LotteryController |
+| Updates lotteries waiting list when an entrant joins or leaves | Lottery |
+|Saves winner and the lottery status|DBConnector|
+|Reads the lotteries a user has joined||
+
+
+
+### Lottery:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keeps the campsites in the lottery  | User |
+| Keeps a lottery's owner |  Campsite |
+| Keeps the registration period | |
+|  Keeps the booking period||
+| |Keeps the number of winners|
+|  Keeps the waiting list capacity||
+|Keeps the waiting list of entrants||
+|Keeps the  list of winners||
+|Keeps the lottery's status(open, drawn , closed)||
+|
+
 
 
 

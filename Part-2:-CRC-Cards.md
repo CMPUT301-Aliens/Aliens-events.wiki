@@ -1,5 +1,18 @@
 # CRC Cards
 
+## Campsite Cards:
+
+###BrowseCampsiteActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Search Campsites | CampsiteController |
+| Filter Campsites by location , date , and number of guests | Campsite |
+|Show the filtered list of campsites | Filter |
+|Show campsite summary | CampsitDetailsActivity |
+||QRScannerActivity|
+
+
 
 ## Reservation Cards: 
 

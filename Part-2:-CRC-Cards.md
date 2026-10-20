@@ -34,7 +34,7 @@
 | | CampsiteDetailsActivity |
 
 
-### MyCampsiteActivity
+### OwnerDashboardActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -154,7 +154,7 @@
 
 
 
-### WaitingListActivity
+### LotteryManagementActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -209,7 +209,7 @@
 
 ## Reservation Cards 
 
-###  ReserveActivity
+###  LotteryWinActivity
 
  | Responsibilities | Collaborators |
 | --- | --- |
@@ -340,7 +340,7 @@ Reservation
 
 ## Notification and message Cards
 
-### NotificationActivity
+### NotificationInboxActivity
 
  |Responsibilities | Collaborators | 
 | --- | --- |

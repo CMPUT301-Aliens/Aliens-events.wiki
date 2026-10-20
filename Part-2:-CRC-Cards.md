@@ -13,6 +13,18 @@
 ||QRScannerActivity|
 
 
+### CampsiteDetailsActivity:-
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Show Campsite details | CampsiteController |
+| Show campsite location on map | Campsite |
+|Rate a campsite | LotteryController |
+|Join a lottery waiting list | Rating |
+||Lottery|
+||QRScannerActivity|
+
+
 
 ## Reservation Cards: 
 

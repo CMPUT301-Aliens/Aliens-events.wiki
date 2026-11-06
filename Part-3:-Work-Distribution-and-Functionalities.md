@@ -23,7 +23,7 @@
 
 **Edward** (5 stories)
 - #7 Device ID (No Login)
-- #1 Update Profile
+- #1 Update Profile 
 - #61 Opt Out of Notifications
 -  #2 Delete Profile
 - #21 Filter Campsites

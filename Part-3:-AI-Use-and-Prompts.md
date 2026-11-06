@@ -3,7 +3,7 @@
 **Tool** Claude (Anthropic)
 
 
-| What i used it for | Prompt | result |
+| Use | Prompt | Result |
 |---|---|---|
 | Debugging Koltin/Compose errors | "Check errors in this code" | fixed the errors using the explanations given |
 

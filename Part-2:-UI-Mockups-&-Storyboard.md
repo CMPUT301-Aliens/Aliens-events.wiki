@@ -20,5 +20,5 @@ Campsite owner storyboard:
 
 Admin storyboard:
 <img width="820" height="814" alt="Screenshot 2026-10-20 at 1 01 28 PM" src="https://github.com/user-attachments/assets/ed83c8bc-18ea-4662-a053-fc159ee50044" />
-
+Update (halfway checkpoint): On the Waitlist & Winner Management screen, the draw now runs automatically once registration ends (US 02.05.01, #35), so there is no "Run Automated Winner Draw" button. The screen shows a Winners list after the draw, and before it, the date the draw will run.
 

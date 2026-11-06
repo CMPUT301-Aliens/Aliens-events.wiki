@@ -1,3 +1,15 @@
+## How we split the work
+
+We split into 3 teams, one for each kind of user in the app. Each team's stories have a matching label on GitHub: User, Owner, or Admin.
+
+| Team | Members | Stories for the halfway checkpoint |
+|---|---|---|
+| User team (entrants) | Edward, Mudit, Owen Ayotte | Profiles, device ID, and notification opt-out (#1, #2, #7, #61). Searching and browsing campsites (#20, #21, #22, #23, #24). Joining and leaving the waitlist (#28, #29). Win and lose notifications (#59, #60) |
+| Owner team (campsite owners) | Harnoor, Janapriya | Registering and managing campsites (#3, #4, #5, #6, #14). Creating lotteries, viewing the waitlist, and drawing winners (#15, #17, #32, #35, #41) |
+| Admin team (administrators) | Esther, Owen Luo | Browsing and removing campsites, profiles, owners, and images (#46, #47, #48, #62, #63, #64, #65). Notification logs (#49) |
+
+Harnoor also set up Firebase and DBConnector for the whole team.
+
 Each row shows what one team member planned for a weekly sprint at its start, and how it went.
 
 ## Sprint 1 (Oct 26 – Nov 1)

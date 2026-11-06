@@ -18,8 +18,8 @@ Each row shows what one team member planned for a weekly sprint at its start, an
 |---|---|---|
 | Harnoor | Firebase setup for the team. US 02.01.01 (#3), US 02.01.02 (#4), US 02.01.03 (#5), US 02.01.04 (#6), US 02.03.01 (#14) | Firebase and Firestore set up with DBConnector (PR #66) |
 | Janapriya | US 02.04.01 (#15), US 02.04.03 (#17), US 02.04.05 (#32) | Started the lottery model, database, controller, and form (PR #67) |
-| Esther | UML class diagram for the team (deliverable 5) | Worked on the UML class diagram |
-| Owen Luo | UML class diagram for the team (deliverable 5) | Worked on the UML class diagram |
+| Esther | UML class diagram for the team  | Worked on the UML class diagram |
+| Owen Luo | UML class diagram for the team  | Worked on the UML class diagram |
 
 ## Sprint 2 (Nov 2 – Nov 8)
 

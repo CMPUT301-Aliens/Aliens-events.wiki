@@ -16,3 +16,4 @@ Welcome to the Aliens-events wiki!
 - [[Part 2: CRC Cards]]
 
 ## Part 3
+- [[Part 3: Sprint Planning]]

@@ -1,2 +1,2 @@
 # Admin UML Diagram
-![Admin URL Diagram](https://github.com/user-attachments/assets/6057112e-f7c4-4a7d-9b56-4721314607a1)
+![Admin URL Diagram](https://github.com/user-attachments/assets/acdb64b0-c5a2-4184-b523-000f79710385)

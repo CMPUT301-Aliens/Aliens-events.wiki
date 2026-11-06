@@ -2,9 +2,9 @@
 
 ## Attendance
 - [x] Harnoor
-- [] Janapriya
+- [ -] Janapriya
 - [x] Edward
-- [] Mudit
+- [ -] Mudit
 - [x] Owen Ayotte
 - [x] Esther
 - [x] Owen Luo

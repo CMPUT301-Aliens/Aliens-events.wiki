@@ -36,8 +36,8 @@
 
 
 **Owen Ayotte** (4 stories)
-- #28 Join Waitlist
-- #29 Leave Waitlist
+- #28 Join Waitlist(moved to the final checkpoint)
+- #29 Leave Waitlist(moved to the final checkpoint)
 - #59 Win Notification
 - #60 Lose Notification
 

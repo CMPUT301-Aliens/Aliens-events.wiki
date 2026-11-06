@@ -28,5 +28,5 @@ Each row shows what one team member planned for a weekly sprint at its start, an
 | Esther | US 03.04.01 (#47), US 03.08.01 (#49), US 03.02.01 (#62), US 03.05.01 (#64) | All 4 done (PRs #74, #79, #88, #90) |
 | Owen Luo | US 03.01.01 (#46), US 03.07.01 (#48), US 03.03.01 (#63), US 03.06.01 (#65) | All 4 built with tests (PRs #75, #78, #80, #84, #95) |
 | Owen Ayotte | US 01.02.01 (#28), US 01.02.02 (#29), US 01.03.01 (#59), US 01.03.02 (#60) | Notification database, controller, and tests for #59 and #60 (PRs #82, #86). #28 and #29 not started |
-| Mudit | US 01.01.01 (#20), US 01.01.03 (#22), US 01.01.04 (#23), US 01.01.05 (#24) | Search, filtered list, summary, and details (PR #85) |
+| Mudit | US 01.01.01 (#20), US 01.01.03 (#22), US 01.01.04 (#23), US 01.01.05 (#24) | All 5 done: campsite model, controller, form, owner dashboard, comments, and tests (PRs #68, #69, #93, #96) | |
 | Janapriya | Finish #15, #17, #32. US 02.09.01 (#41), US 02.05.01 (#35) | All 5 done (PRs #77, #83, #87, #94) |

@@ -36,8 +36,5 @@
 | Use | Prompt | Result |
 |---|---|---|
 | figuring out firestore implementation | "assume using kotlin firestore i want to append an item to the end of document if the document already exists and create the document then append to it if it does not exist yet. how do i do so" | notification loggging functions |
-| figuring out how to read from firestore correctly |   //"```
-    //.addOnSuccessListener { usersNotifications -> onSuccess(usersNotifications.toObject(mapOf<String, List<Notification>>))
-    //```
-    //Trying to return the value of this mapOf for specific key string." | functions for reading from notification database |
+| figuring out how to read from firestore correctly |   ```.addOnSuccessListener { usersNotifications ->onSuccess(usersNotifications.toObject(mapOf<String, List<Notification>>))``` Trying to return the value of this mapOf for specific key string." | functions for reading from notification database |
 

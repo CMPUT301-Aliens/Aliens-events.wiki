@@ -13,6 +13,6 @@
 
 | Use | Prompt | Result |
 |---|---|---|
-| Step-by-step help | "give me steps" | I wrote most of the code myself |
+| Step-by-step help | "give me steps" | Followed the steps to build my lottery stories  |
 | Testing and Wiki | "run the tests" | Ran tests before merging PRs and drafted Wiki pages |
 

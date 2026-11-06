@@ -16,3 +16,14 @@
 | Step-by-step help | "give me steps" | Followed the steps to build my lottery stories  |
 | Testing and Wiki | "run the tests" | Ran tests before merging PRs and drafted Wiki pages |
 
+## Edward (Entrant Team: #20, #21, #22, #23, #24)
+
+**Tool** Claude (Anthropic)
+
+| Use | Prompt | Result |
+|---|---|---|
+| Merging two versions of the search screen | "is there a way to merge these two files all together, I want to keep the filter UI" | Merged filter UI, search bar and details navigation into one screen |
+| Debugging Git and build errors | "why wont this run" | Added the missing Coil dependency and fixed the pull and merge steps |
+| Writing unit tests | "write test cases for CampsiteController" | Added tests for location, guests and date range filtering |
+| Implement firebase to code | "What are the steps to implement firebase so I can connect my profilescreen to store the data?" | showed the process to connect firebase to ui.
+

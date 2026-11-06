@@ -20,3 +20,4 @@ Welcome to the Aliens-events wiki!
 - [[Part 3: AI Use and Prompts]]
 - [[Part 3: Meeting minutes]]
 - [[Part 3: Work Distribution and Functionalities]]
+- [[Part 3: UML Diagrams]]

@@ -38,3 +38,12 @@
 | figuring out firestore implementation | "assume using kotlin firestore i want to append an item to the end of document if the document already exists and create the document then append to it if it does not exist yet. how do i do so" | notification loggging functions |
 | figuring out how to read from firestore correctly |   ```.addOnSuccessListener { usersNotifications ->onSuccess(usersNotifications.toObject(mapOf<String, List<Notification>>))``` Trying to return the value of this mapOf for specific key string." | functions for reading from notification database |
 
+## Esther Sim (Admin Team: #47, #62, #64, #49)
+
+**Tool** Google Gemini
+
+| Use | Prompt | Result |
+|---|---|---|
+| getting a list of objects from a Firestore document | "how do i convert the database date into a list if the items are grouped in a field in a single document?" | get all notifications function |
+| writing tests | "can you write some test cases for my notification function, getting profiles/campsites, and deleting campsites?" | Usercontroller test file, CampsiteController test file, added tests to NotificationController test file |
+| help with admin UI screens | "give me a guideline for the admin dashboard and admin logs screens" | admin logs screen, admin dashboard screen |

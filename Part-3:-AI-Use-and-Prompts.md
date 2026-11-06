@@ -16,7 +16,7 @@
 | Step-by-step help | "give me steps" | Followed the steps to build my lottery stories  |
 | Testing and Wiki | "run the tests" | Ran tests before merging PRs and drafted Wiki pages |
 
-## Edward (Entrant Team: #20, #21, #22, #23, #24)
+## Edward (Entrant Team: #1, #2, #7, #1, #61)
 
 **Tool** Claude (Anthropic)
 

@@ -7,3 +7,12 @@
 |---|---|---|
 | Debugging Koltin/Compose errors | "Check errors in this code" | fixed the errors using the explanations given |
 
+## Janapriya (Owner Team : #15, #17, #32, #35, #41)
+
+**Tool** Claude Code (Anthropic)
+
+| Use | Prompt | Result |
+|---|---|---|
+| Step-by-step help | "give me steps" | I wrote most of the code myself |
+| Testing and Wiki | "run the tests" | Ran tests before merging PRs and drafted Wiki pages |
+

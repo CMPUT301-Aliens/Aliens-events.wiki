@@ -5,7 +5,7 @@ user screens:
 <img width="817" height="816" alt="image" src="https://github.com/user-attachments/assets/a7693a66-7ea6-46f1-abea-6409312f0e32" />
 
 campsite owner screens:
-<img width="667" height="610" alt="image" src="https://github.com/user-attachments/assets/b462924b-f87e-482d-b89a-443f9b80355a" />
+<img width="752" height="724" alt="image" src="https://github.com/user-attachments/assets/ac73b987-595a-4d56-939a-3da939e34b12" />
 
 
 

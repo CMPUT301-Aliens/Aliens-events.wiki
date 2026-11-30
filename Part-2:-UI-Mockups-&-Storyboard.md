@@ -5,7 +5,8 @@ user screens:
 <img width="817" height="816" alt="image" src="https://github.com/user-attachments/assets/a7693a66-7ea6-46f1-abea-6409312f0e32" />
 
 campsite owner screens:
-<img width="970" height="838" alt="image" src="https://github.com/user-attachments/assets/3c22358a-0650-4a1a-abd2-45c5d1226bd0" />
+<img width="923" height="838" alt="image" src="https://github.com/user-attachments/assets/bb147a73-b245-4673-a095-bc67c446fd26" />
+
 
 admin screens:
 <img width="1064" height="900" alt="Screenshot 2026-10-20 at 1 01 59 PM" src="https://github.com/user-attachments/assets/05e3305b-1891-4b60-b877-6092286742f5" />

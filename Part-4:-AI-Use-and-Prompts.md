@@ -17,3 +17,11 @@ Tool: Claude (Anthropic)
 | UI restyle to match storyboard | "How do I match the storyboard vs what we have on the current ui" | Shared AppComponents.kt and an updated theme/colours; screens restyled to the orange storyboard style |
 | #58 cancellation confirmation | "What is the step-by-step to accomplish #58??" | Cancellation notification in ReservationController, plus CancellationConfirmationDialog with CSV download |
 | Unit tests | "make tests for waitlist if they get into the lottery?" | LotteryWaitlistFlowTest, BookingRulesTest; extended ReservationControllerTest|
+
+## Harnoor (stories: #13, #36–#40, #42, #44, available dates, images)
+**Tool:** Claude (Anthropic)
+
+| Use | Prompt | Result |
+|---|---|---|
+| QR code (#13) | "How do I generate a campsite QR code with ZXing?" | QRCodeActivity + QR methods in CampsiteController || Dates + images | "How do I add available dates and free photo upload?" | AvailableDatesField, Base64 photos |
+| Sent notifications (#44) | "How can owners see notifications they sent?" | SentNotificationsSection |

@@ -21,3 +21,16 @@ Each row shows what one team member planned at the start of the sprint, and how 
 | Edward | US 01.04.01 (#30), US 01.04.02 (#31), US 01.04.03 (#52), US 01.07.02 (#58), Match Score ranking (bonus) | 4 done: win screen with available dates, choosing a campsite and dates, declining, and match score ranking (PR #132). Connecting the win screen to the booking period check and reservation confirmation is in review (PR #143). Cancellation confirmation (#58) is still to do |
 | Mudit | US 01.11.01 (#19), US 01.08.02 (#108), US 01.12.01 (#25), US 01.06.01 (#55), US 01.06.02 (#56), US 01.07.01 (#57) | App policy written (PR #135) and added to the policy page (PR #142). Profile image, QR scan, and active and past reservations are in review (PRs #136, #137, #138, #139). Cancelling a reservation (#57) is still to do |
 | Owen Ayotte | US 01.02.01 (#28), US 01.02.02 (#29), US 01.03.01 (#59), US 01.03.02 (#60) | Joining and leaving the waitlist from the campsite screen done, with tests (PRs #118, #127). The active waitlists screen and win and lose notifications (#59, #60) are in progress on his branch |
+## Team tasks for the final checkpoint
+
+Besides our user stories, we split up these team tasks. At our Nov 26 meeting we also agreed that anyone who finished their stories early would help with screen navigation and menus.
+
+| Task | Who | Update |
+|---|---|---|
+| Welcome screen with device ID sign-in, and a placeholder policy screen | Esther | Done: welcome screen that signs in with the device ID, buttons for the 3 roles, a policy screen, and tests (PR #134) |
+| Admin menu with the role switcher (US 03.11.01), and connecting the welcome screen to the 3 dashboards | Owen Luo | Done: admin menu for switching between admin, owner, and entrant, with tests (PR #145) |
+| Entrant slide-out menu (Explore, Waitlists, Bookings, Profile) on the 4 main entrant screens | Harnoor | Done as part of the UI restyle (PR #149) |
+| Orange theme on all screens | Edward | Done: orange app theme (PR #145), and every screen restyled to match the storyboard (PR #149) |
+| Mockups and storyboards for the 6 new stories (US 01.14.01, US 02.04.08, US 03.09.01, US 03.10.01, US 01.13.02, US 01.08.02) | Janapriya, Edward | Done: Edward made the mockups for the new stories |
+| Part 4 sprint planning and wiki | Janapriya, Harnoor | Done: this Sprint Planning page |
+| Update the UML diagrams | Owen Luo, Esther | In progress: the Part 4 UML Diagrams page is started |

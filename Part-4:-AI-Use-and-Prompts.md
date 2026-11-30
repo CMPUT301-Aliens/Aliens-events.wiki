@@ -29,3 +29,12 @@ Tool: Claude (Anthropic)
 | Screen layouts (QRCodeActivity, OwnerReservationsActivity, RulesConfirmationDialog, SentNotificationsSection, AvailableDatesField) | "How should I lay out this screen to match the storyboard?" | Layout suggested by AI, then adapted to our storyboard |
 | Debugging Kotlin/Compose errors in my screens | "Check errors in this code" | Fixed the errors using the explanations given |
 | Step-by-step help for my Part 4 stories | "Give me steps" | Followed the steps to build the QR code, reservations, available dates and images |
+
+## Owen Ayotte (stories: #28, #29, #59, #60)
+**Tool:** Claude (Anthropic)
+
+| Use | Prompt | Result |
+|---|---|---|
+| Convert Date object to string representing time until that date | "have kotlin date() object. how to get string representation of how many days/hours/minutes date is in future" | getTimeUntilLotteryEnd function in campsiteDetailsScreen2 |
+| Displaying waitlist on top of each other to be viewed | (MS PAINT DIAGRAM OF REQUESTED UI TEMPLATE) "Have list of kotlin class i want to display in this form, where blue is an image, yellow is a button, and all other colours are text. Need to display directly under other part of composible function" | WaitlistRow function in ActiveWaitlistsActivity |
+| Reformat string to have all words start with a capital and replace underscores with spaces | 'Kotlin code that upon receiving a string of form "abc_def" outputs string of the form "Abc Def"' | else statement in NotificationRow |

@@ -2,7 +2,7 @@
 user screens:
 
 <img width="500" height="500" alt="Group 1" src="https://github.com/user-attachments/assets/73ff65a0-cc08-4ceb-9038-76992b525120" />
-<img width="800" height="800" alt="Group 2" src="https://github.com/user-attachments/assets/480a16b8-c458-48c1-8de6-7d3f1afe778d" />
+<img width="817" height="816" alt="image" src="https://github.com/user-attachments/assets/a7693a66-7ea6-46f1-abea-6409312f0e32" />
 
 campsite owner screens:
 <img width="970" height="838" alt="image" src="https://github.com/user-attachments/assets/3c22358a-0650-4a1a-abd2-45c5d1226bd0" />

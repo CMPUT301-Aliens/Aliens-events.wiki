@@ -38,3 +38,10 @@ Tool: Claude (Anthropic)
 | Convert Date object to string representing time until that date | "have kotlin date() object. how to get string representation of how many days/hours/minutes date is in future" | getTimeUntilLotteryEnd function in campsiteDetailsScreen2 |
 | Displaying waitlist on top of each other to be viewed | (MS PAINT DIAGRAM OF REQUESTED UI TEMPLATE) "Have list of kotlin class i want to display in this form, where blue is an image, yellow is a button, and all other colours are text. Need to display directly under other part of composible function" | WaitlistRow function in ActiveWaitlistsActivity |
 | Reformat string to have all words start with a capital and replace underscores with spaces | 'Kotlin code that upon receiving a string of form "abc_def" outputs string of the form "Abc Def"' | else statement in NotificationRow |
+
+## Owen Luo (Stories: #50, #54, #113, #112, #109, #26)
+**Tool:** Gemini
+| Use | Prompt | Result |
+|---|---|---|
+|Updates reviews page with new reviews|How can I constantly check for new reviews so I don't have to open and close the review page to see new ones|real time listener in CampsiteDetailsScreen.kt|
+|Fixed back button navigation with admin menu|Why does pressing back after choosing entrant as an admin close the app|back naviagtion in AdminMenuActivity.kt, AdminDashboardActivity.kt and MainActivity.kt|

@@ -33,4 +33,4 @@ Besides our user stories, we split up these team tasks. At our Nov 26 meeting we
 | Orange theme on all screens | Edward | Done: orange app theme (PR #145), and every screen restyled to match the storyboard (PR #149) |
 | Mockups and storyboards for the 6 new stories (US 01.14.01, US 02.04.08, US 03.09.01, US 03.10.01, US 01.13.02, US 01.08.02) | Janapriya, Edward | Done: Edward made the mockups for the new stories |
 | Part 4 sprint planning and wiki | Janapriya, Harnoor | Done: this Sprint Planning page |
-| Update the UML diagrams | Owen Luo, Esther | In progress: the Part 4 UML Diagrams page is started |
+| Update the UML diagrams | Owen Luo, Esther | Done |

@@ -40,7 +40,7 @@ Besides our user stories, we split up these team tasks. At our Nov 26 meeting we
 
 | Who | Planned | Update |
 |---|---|---|
-| Harnoor | Entrant slide-out menu, sprint planning and wiki | Done: no-bookings message on the calendar (#36) and recipients and details in sent notifications (#44) (PR #152), and citations in her screens (PR #157). The menu was done as part of the UI restyle (PR #149). Helped write this page |
+| Harnoor | Entrant slide-out menu, sprint planning and wiki | Done: no-bookings message on the calendar (#36) and recipients and details in sent notifications (#44) (PR #152), and citations in her screens (PR #157). The menu was done as part of the UI restyle (PR #149). reviewed this page |
 | Janapriya | Sprint planning and wiki, mockups for the 6 new stories | Done: wrote this Sprint Planning page, updated the mockups and storyboard page with Edward, and reviewed and tested teammates' PRs before merging (PRs #136 to #139, #145, #146, #152, #161) |
 | Esther | UML diagrams | Done: fixed bugs in Owen Ayotte's waitlist screens (PR #155), set up the Part 4 wiki pages, and added the User UML diagram (PR #160) |
 | Owen Luo | Admin menu (#50), UML diagrams | Done: admin menu for switching roles, with tests (PR #145), and the Admin and Owner UML diagrams (PR #158) |

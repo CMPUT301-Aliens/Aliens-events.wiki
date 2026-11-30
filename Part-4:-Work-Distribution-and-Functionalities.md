@@ -55,7 +55,7 @@ Final Checkpoint Work Distribution
 - #57 US 01.07.01 Cancel my reservation
 
 **Owen Ayotte** (4 stories)
-- #28 US 01.02.01 Join waitlist
-- #29 US 01.02.02 Leave waitlist
-- #59 US 01.03.01 Win notification
-- #60 US 01.03.02 Lose notification
+- #28 US 01.02.01 Join waitlist (moved from the halfway checkpoint)
+- #29 US 01.02.02 Leave waitlist (moved from the halfway checkpoint)
+- #59 US 01.03.01 Win notification (moved from the halfway checkpoint)
+- #60 US 01.03.02 Lose notification (moved from the halfway checkpoint)

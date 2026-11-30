@@ -36,3 +36,14 @@ Besides our user stories, we split up these team tasks. At our Nov 26 meeting we
 | Mockups and storyboards for the 6 new stories (US 01.14.01, US 02.04.08, US 03.09.01, US 03.10.01, US 01.13.02, US 01.08.02) | Janapriya, Edward | Done(updated them for new stories) |
 | Part 4 sprint planning and wiki | Janapriya, Harnoor | Done: this Sprint Planning page |
 | Update the UML diagrams | Owen Luo, Esther | Done |
+## Sprint 4 (Nov 30 – final checkpoint)
+
+| Who | Planned | Update |
+|---|---|---|
+| Harnoor | Entrant slide-out menu, sprint planning and wiki | Done: no-bookings message on the calendar (#36) and recipients and details in sent notifications (#44) (PR #152), and citations in her screens (PR #157). The menu was done as part of the UI restyle (PR #149). Helped write this page |
+| Janapriya | Sprint planning and wiki, mockups for the 6 new stories | Done: wrote this Sprint Planning page, updated the mockups and storyboard page with Edward, and reviewed and tested teammates' PRs before merging (PRs #136 to #139, #145, #146, #152, #161) |
+| Esther | UML diagrams | Done: fixed bugs in Owen Ayotte's waitlist screens (PR #155), set up the Part 4 wiki pages, and added the User UML diagram (PR #160) |
+| Owen Luo | Admin menu (#50), UML diagrams | Done: admin menu for switching roles, with tests (PR #145), and the Admin and Owner UML diagrams (PR #158) |
+| Edward | Win screen connection (PR #143), cancellation confirmation (#58), orange theme | Done: win screen connected to the booking period check and reservation confirmation (PR #143), cancellation confirmation with CSV (#58) and every screen restyled to match the storyboard (PR #149), a fix in ReservationController (PR #153), and UI tests updated for the new look (PR #159) |
+| Mudit | Profile image, QR scan, active and past reservations, cancelling a reservation (#57) | Done: profile image (PR #136), QR scan (PR #137), active and past reservations (PRs #138, #139), cancelling a reservation (PRs #146, #147), and UI tests for the policy screen (PR #161). Removing a profile image is not built yet |
+| Owen Ayotte | Active waitlists screen, win and lose notifications (#59, #60) | Mostly done: active waitlists and notifications screens (PRs #148, #151), a confirmation before leaving a lottery, and UI tests for notifications (PR #156). Esther helped finish some fixes (PR #155) |

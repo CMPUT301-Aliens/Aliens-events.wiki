@@ -12,6 +12,7 @@ admin screens:
 
 ## Storyboards
 User storyboard:
+
 <img width="746" height="872" alt="image" src="https://github.com/user-attachments/assets/b36ec341-71c4-424e-861c-431480b8eab8" />
 
 Campsite owner storyboard:

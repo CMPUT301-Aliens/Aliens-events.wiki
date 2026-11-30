@@ -26,3 +26,6 @@ Tool: Claude (Anthropic)
 | QR code (#13) | "How do I generate a campsite QR code with ZXing?" | QRCodeActivity + QR methods in CampsiteController |
 | Dates + images | "How do I add available dates and free photo upload?" | AvailableDatesField, Base64 photos |
 | Sent notifications (#44) | "How can owners see notifications they sent?" | SentNotificationsSection |
+| Screen layouts (QRCodeActivity, OwnerReservationsActivity, RulesConfirmationDialog, SentNotificationsSection, AvailableDatesField) | "How should I lay out this screen to match the storyboard?" | Layout suggested by AI, then adapted to our storyboard |
+| Debugging Kotlin/Compose errors in my screens | "Check errors in this code" | Fixed the errors using the explanations given |
+| Step-by-step help for my Part 4 stories | "Give me steps" | Followed the steps to build the QR code, reservations, available dates and images |

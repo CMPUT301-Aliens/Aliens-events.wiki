@@ -9,7 +9,7 @@ campsite owner screens:
 
 
 admin screens:
-<img width="1064" height="900" alt="Screenshot 2026-10-20 at 1 01 59 PM" src="https://github.com/user-attachments/assets/05e3305b-1891-4b60-b877-6092286742f5" />
+<img width="912" height="832" alt="image" src="https://github.com/user-attachments/assets/30ee71ac-0f75-41b2-a2f9-a96f54c94cca" />
 
 ## Storyboards
 User storyboard:

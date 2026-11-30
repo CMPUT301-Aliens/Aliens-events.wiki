@@ -12,7 +12,7 @@ admin screens:
 
 ## Storyboards
 User storyboard:
-<img width="1000" height="1000" alt="User storyboard" src="https://github.com/user-attachments/assets/00a0cceb-6381-4fe2-858f-a3aa4aaa8c40" />
+<img width="746" height="872" alt="image" src="https://github.com/user-attachments/assets/b36ec341-71c4-424e-861c-431480b8eab8" />
 
 Campsite owner storyboard:
 <img width="754" height="684" alt="image" src="https://github.com/user-attachments/assets/65f3591b-b78c-4783-9cea-10a90f15cd7c" />
@@ -20,7 +20,8 @@ Campsite owner storyboard:
 
 
 Admin storyboard:
-<img width="820" height="814" alt="Screenshot 2026-10-20 at 1 01 28 PM" src="https://github.com/user-attachments/assets/ed83c8bc-18ea-4662-a053-fc159ee50044" />
+<img width="825" height="826" alt="image" src="https://github.com/user-attachments/assets/7f5762c7-829b-44ae-a3c0-575da353c89e" />
+
 
 Update (halfway checkpoint): On the Waitlist & Winner Management screen, the draw now runs automatically once registration ends (US 02.05.01, #35), so there is no "Run Automated Winner Draw" button. The screen shows a Winners list after the draw, and before it, the date the draw will run.
 

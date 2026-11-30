@@ -23,5 +23,5 @@ Tool: Claude (Anthropic)
 
 | Use | Prompt | Result |
 |---|---|---|
-| QR code (#13) | "How do I generate a campsite QR code with ZXing?" | QRCodeActivity + QR methods in CampsiteController || Dates + images | "How do I add available dates and free photo upload?" | AvailableDatesField, Base64 photos |
+| QR code (#13) | "How do I generate a campsite QR code with ZXing?" | QRCodeActivity + QR methods in CampsiteController | Dates + images | "How do I add available dates and free photo upload?" | AvailableDatesField, Base64 photos |
 | Sent notifications (#44) | "How can owners see notifications they sent?" | SentNotificationsSection |

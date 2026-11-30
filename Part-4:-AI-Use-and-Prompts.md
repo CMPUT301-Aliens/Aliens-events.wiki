@@ -45,3 +45,14 @@ Tool: Claude (Anthropic)
 |---|---|---|
 |Updates reviews page with new reviews|How can I constantly check for new reviews so I don't have to open and close the review page to see new ones|real time listener in CampsiteDetailsScreen.kt|
 |Fixed back button navigation with admin menu|Why does pressing back after choosing entrant as an admin close the app|back naviagtion in AdminMenuActivity.kt, AdminDashboardActivity.kt and MainActivity.kt|
+
+## Janapriya (stories: #16, #18, #33, #34, #43, #111)
+
+**Tool:** Claude Code (Anthropic)
+
+| Use | Prompt | Result |
+|---|---|---|
+| Step-by-step help building my stories | "how many steps for 43", "ok let's start" | Followed the steps and code to build my stories, then tested them in the app |
+| Checking my work and tests | "done, check my work" | Caught mistakes before pushing and added unit tests |
+| Reviewing and testing teammates' work | "review 136" | Found build errors and failing tests before merging; tested Harnoor's features |
+| PR descriptions, messages and wiki | "check if my description cover everything" | PR descriptions, Discord messages, and the Sprint Planning page |

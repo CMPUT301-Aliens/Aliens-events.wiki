@@ -55,4 +55,4 @@ Tool: Claude (Anthropic)
 | Step-by-step help building my stories | "how many steps for 43", "ok let's start" | Followed the steps and code to build my stories, then tested them in the app |
 | Checking my work and tests | "done, check my work" | Caught mistakes before pushing and added unit tests |
 | Reviewing and testing teammates' work | "check my review for 136" | Found build errors and failing tests before merging; tested teammate's features |
-| PR descriptions, messages and wiki | "check if my description cover everything" | PR descriptions, Discord messages, and the Sprint Planning page |
+| PR descriptions, messages and wiki | "check if my description covers everything" | PR descriptions, Discord messages, and the Sprint Planning page |

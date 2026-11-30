@@ -1,7 +1,7 @@
 ## How we split the work
 
-We kept the same 3 teams as Part 3: User, Owner, and Admin. Each team's stories have a matching label on GitHub. On Nov 23 we added 6 new stories (#108 to #113), and the Admin team also took on some User and Owner stories.
-
+We kept the same 3 teams as Part 3: User, Owner, and Admin. Each team's stories have a matching label on GitHub. 
+we added 6 new stories (#108 to #113)
 | Team | Members | Stories for the final checkpoint |
 |---|---|---|
 | User team (entrants) | Edward, Mudit, Owen Ayotte | Winning and booking (#30, #31, #52), cancellation confirmation (#58), and match score ranking (bonus). App policy (#19), profile image (#108), QR scan (#25), active and past reservations (#55, #56), and cancelling a reservation (#57). Joining and leaving the waitlist (#28, #29), and win and lose notifications (#59, #60) |

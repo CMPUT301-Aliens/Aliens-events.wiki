@@ -22,17 +22,7 @@ Each row shows what one team member planned at the start of the sprint, and how 
 | Mudit | US 01.11.01 (#19), US 01.08.02 (#108), US 01.12.01 (#25), US 01.06.01 (#55), US 01.06.02 (#56), US 01.07.01 (#57) | App policy written (PR #135) and added to the policy page (PR #142). Profile image, QR scan, and active and past reservations are in review (PRs #136, #137, #138, #139). Cancelling a reservation (#57) is still to do |
 | Owen Ayotte | US 01.02.01 (#28), US 01.02.02 (#29), US 01.03.01 (#59), US 01.03.02 (#60) | Joining and leaving the waitlist from the campsite screen done, with tests (PRs #118, #127). The active waitlists screen and win and lose notifications (#59, #60) are in progress on his branch |
 
-## Sprint 4 (Nov 30 – final checkpoint)
 
-| Who | Planned | Update |
-|---|---|---|
-| Harnoor | Entrant slide-out menu, Part 4 sprint planning and wiki (with Janapriya) | Added the "no bookings" message (#36), and who each sent notification went to plus a details popup (#44), on the restyled screens (PR #152). The entrant menu was done as part of the UI restyle (PR #149) |
-| Janapriya | Part 4 sprint planning and wiki (with Harnoor), mockups for the new stories (with Edward) | Wrote this Sprint Planning page, reviewed teammates' PRs (#136 to #139, #145, #146, #152), and tested Harnoor's owner features on my emulator. Edward made the mockups for the new stories |
-| Esther | Welcome screen and policy placeholder, updating the UML (with Owen Luo) | Welcome screen was done in Sprint 3 (PR #134). Fixed bugs in Owen Ayotte's waitlist screens (PR #155) and created the Part 4 wiki pages. UML diagrams in progress |
-| Owen Luo | Finish US 03.11.01 (#50) with the admin menu and role switcher, updating the UML (with Esther) | Admin menu for switching between admin, owner, and entrant done, with fixes from review and tests (PR #145). UML diagrams in progress |
-| Edward | Finish #143 and US 01.07.02 (#58), orange theme on all screens, mockups for the new stories (with Janapriya) | Win screen connected to the booking period check and reservation confirmation (PR #143). Cancellation confirmation by notification or CSV (#58), and every screen restyled to match the storyboard (PR #149). A fix to ReservationController (PR #153). Made the mockups for the new stories and updated the Part 4 AI Use page |
-| Mudit | Finish US 01.08.02 (#108), US 01.12.01 (#25), US 01.06.01 (#55), US 01.06.02 (#56), US 01.07.01 (#57) | All merged: profile image upload (PR #136), QR scan to open a campsite (PR #137), active and past reservations (PRs #138, #139), and cancelling a reservation (PRs #146, #147). Removing a profile image is not built yet |
-| Owen Ayotte | Finish US 01.02.02 (#29), US 01.03.01 (#59), US 01.03.02 (#60) | Active waitlists screen and the win and lose notifications screen added (PRs #148, #151), with bug fixes from Esther (PR #155). Tests for these screens are still to do |
 ## Team tasks for the final checkpoint
 
 Besides our user stories, we split up these team tasks. At our Nov 26 meeting we also agreed that anyone who finished their stories early would help with screen navigation and menus.

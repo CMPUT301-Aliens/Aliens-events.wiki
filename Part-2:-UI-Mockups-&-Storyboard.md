@@ -16,8 +16,7 @@ User storyboard:
 <img width="746" height="872" alt="image" src="https://github.com/user-attachments/assets/b36ec341-71c4-424e-861c-431480b8eab8" />
 
 Campsite owner storyboard:
-<img width="754" height="684" alt="image" src="https://github.com/user-attachments/assets/65f3591b-b78c-4783-9cea-10a90f15cd7c" />
-
+<img width="923" height="838" alt="image" src="https://github.com/user-attachments/assets/29df79fb-2e33-4023-9f93-a9b9c269806e" />
 
 
 Admin storyboard:

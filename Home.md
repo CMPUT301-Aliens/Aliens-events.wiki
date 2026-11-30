@@ -25,3 +25,4 @@ Welcome to the Aliens-events wiki!
 ## Part 4
 - [[Part 4: Sprint Planning]]
 - [[Part 4: AI Use and Prompts]]
+- [[Part 4: Meeting minutes]]

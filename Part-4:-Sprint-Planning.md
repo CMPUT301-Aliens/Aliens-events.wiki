@@ -31,6 +31,6 @@ Besides our user stories, we split up these team tasks. At our Nov 26 meeting we
 | Admin menu with the role switcher (US 03.11.01), and connecting the welcome screen to the 3 dashboards | Owen Luo | Done: admin menu for switching between admin, owner, and entrant, with tests (PR #145) |
 | Entrant slide-out menu (Explore, Waitlists, Bookings, Profile) on the 4 main entrant screens | Harnoor | Done as part of the UI restyle (PR #149) |
 | Orange theme on all screens | Edward | Done: orange app theme (PR #145), and every screen restyled to match the storyboard (PR #149) |
-| Mockups and storyboards for the 6 new stories (US 01.14.01, US 02.04.08, US 03.09.01, US 03.10.01, US 01.13.02, US 01.08.02) | Janapriya, Edward | Done: Edward made the mockups for the new stories |
+| Mockups and storyboards for the 6 new stories (US 01.14.01, US 02.04.08, US 03.09.01, US 03.10.01, US 01.13.02, US 01.08.02) | Janapriya, Edward | Done |
 | Part 4 sprint planning and wiki | Janapriya, Harnoor | Done: this Sprint Planning page |
 | Update the UML diagrams | Owen Luo, Esther | Done |

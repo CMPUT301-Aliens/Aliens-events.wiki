@@ -23,3 +23,4 @@ Welcome to the Aliens-events wiki!
 - [[Part 3: UML Diagrams]]
 
 ## Part 4
+- [[Part 4: Sprint Planning]]

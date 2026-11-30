@@ -11,10 +11,8 @@
 
 
 ## Takeaways
-- Firebase and Firestore are set up for the whole team, with a shared DBConnector (PR #66)
-- Split each team's stories evenly between its members (see the Work Distribution page)
-- Decisions:
-  - The user ID is the device ID (#7)
-  - Notifications and messages are separate classes; notifications are shown in an
-    in-app inbox, not as phone push notifications
+* try get all our code done by Saturday
+* make sure to make many small commits and pull requests
+* we’re demoing our app on Thursday next week, ~5 mins long
+* anyone who finishes their tasks and tests early, work on navigation of screens and menu
 

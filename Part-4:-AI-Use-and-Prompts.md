@@ -8,7 +8,7 @@
 | fixing failing test in reservationControllerTest | "this line is givving an error in reservation controller test: private class FakeNotificationDB : NotificationDB { " | NotificationDB interface also requires saveIncomingNotification and saveOutgoingNotification |
 | help with reservation popup screen | "can you help me with the Reservation Confirmation Popup screen?" | ReservationConfirmationDialog screen |
 
-Edward Bui (stories: #30, #31, #52, #58, Match Score bonus)
+## Edward Bui (stories: #30, #31, #52, #58, Match Score bonus)
 
 Tool: Claude (Anthropic)
 
